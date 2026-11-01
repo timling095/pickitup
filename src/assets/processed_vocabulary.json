@@ -11790,97 +11790,19 @@
     "pos": "noun"
   },
   {
-    "id": "18f00b46-6868-426e-9b68-d892c35e5a60",
-    "raw_term": "習慣",
-    "term": "習慣",
-    "reading": "しゅうかん",
-    "definition": "習慣",
-    "pitch_accent": 0,
-    "affix_type": "none",
-    "lesson_id": "13",
-    "pos_raw": "名詞",
-    "pos": "noun"
-  },
-  {
-    "id": "36eccdb3-84ed-49e1-818c-a4ed9fc8df56",
-    "raw_term": "慣れます",
-    "term": "慣れます",
-    "reading": "なれます",
-    "definition": "習慣；適應；熟練",
-    "pitch_accent": 3,
-    "affix_type": "none",
-    "lesson_id": "13",
-    "dic_form": "慣れる",
-    "dic_form_reading": "なれる",
-    "dic_form_pitch_accent": 2,
-    "pos_raw": "動詞",
-    "pos": "verb"
-  },
-  {
-    "id": "0e7d17a0-8541-4d66-a9fe-0e9375e9c4f9",
-    "raw_term": "ホストファミリー",
-    "term": "ホストファミリー",
-    "reading": "ホストファミリー",
-    "definition": "(寄宿家庭)以主人身分接待的家庭",
-    "pitch_accent": 4,
-    "affix_type": "none",
-    "lesson_id": "13",
-    "pos_raw": "名詞",
-    "pos": "noun"
-  },
-  {
-    "id": "d75a1431-1662-463f-86dd-19850a8c764d",
-    "raw_term": "玄関",
-    "term": "玄関",
-    "reading": "げんかん",
-    "definition": "玄關；正門；大門口",
-    "pitch_accent": 1,
-    "affix_type": "none",
-    "lesson_id": "13",
-    "pos_raw": "名詞",
-    "pos": "noun"
-  },
-  {
-    "id": "197073dd-5cec-4897-9253-0c9a848a47b2",
-    "raw_term": "どちらでも",
-    "term": "どちらでも",
-    "reading": "どちらでも",
-    "definition": "哪一個都～",
-    "pitch_accent": 1,
-    "affix_type": "none",
-    "lesson_id": "13",
-    "pos_raw": "詞組",
-    "pos": "phrase"
-  },
-  {
-    "id": "57233609-a0bb-4716-b437-cde6c53c5eb2",
-    "raw_term": "びっくりします",
-    "term": "びっくりします",
-    "reading": "びっくりします",
-    "definition": "吃驚；嚇一跳",
-    "pitch_accent": 6,
-    "affix_type": "none",
-    "lesson_id": "13",
-    "dic_form": "びっくりする",
-    "dic_form_reading": "びっくりする",
-    "dic_form_pitch_accent": 3,
-    "pos_raw": "動詞",
-    "pos": "verb"
-  },
-  {
-    "id": "dba7c025-4b31-477a-8658-83ef5b83bfd6",
+    "id": "ce6ad95c-ad01-41c1-b7d7-fe9a6d99c9dc",
     "raw_term": "だめ",
     "term": "だめ",
     "reading": "だめ",
-    "definition": "不行的；無用的；白費的",
+    "definition": "不行；不能；徒勞",
     "pitch_accent": 2,
     "affix_type": "none",
     "lesson_id": "13",
-    "pos_raw": "ナ形容詞",
-    "pos": "na_adj"
+    "pos_raw": "名詞",
+    "pos": "noun"
   },
   {
-    "id": "13250d06-8703-4ade-87d3-4dc5c503b80c",
+    "id": "760125fc-fc4d-4f42-8d55-ddaa2cb3aeef",
     "raw_term": "ごみ",
     "term": "ごみ",
     "reading": "ごみ",
@@ -11892,11 +11814,11 @@
     "pos": "noun"
   },
   {
-    "id": "58490aa6-d41e-43b8-a05c-07ecc0bcdf02",
+    "id": "dc2b94f4-5981-4edb-b7e2-ddc49cec1abe",
     "raw_term": "捨てます",
     "term": "捨てます",
     "reading": "すてます",
-    "definition": "扔；丟棄",
+    "definition": "丟掉；捨棄",
     "pitch_accent": 3,
     "affix_type": "none",
     "lesson_id": "13",
@@ -11907,11 +11829,11 @@
     "pos": "verb"
   },
   {
-    "id": "d867ce7f-76e3-40cf-964b-fc6c6d8cdaca",
+    "id": "b51a975e-1732-44ab-96f9-25877a41f553",
     "raw_term": "給料",
     "term": "給料",
     "reading": "きゅうりょう",
-    "definition": "工資；薪水",
+    "definition": "薪水",
     "pitch_accent": 1,
     "affix_type": "none",
     "lesson_id": "13",
@@ -11919,23 +11841,11 @@
     "pos": "noun"
   },
   {
-    "id": "0eb80fc1-b52a-4ea5-9a8c-e16f2e380c64",
-    "raw_term": "ペア",
-    "term": "ペア",
-    "reading": "ペア",
-    "definition": "一對；一雙",
-    "pitch_accent": 1,
-    "affix_type": "none",
-    "lesson_id": "13",
-    "pos_raw": "名詞",
-    "pos": "noun"
-  },
-  {
-    "id": "cd61f00d-4a4b-4763-bae3-f20f09fddfcc",
+    "id": "7995cf5c-ee5e-42e7-81a5-6e0ad569c4c1",
     "raw_term": "規則",
     "term": "規則",
     "reading": "きそく",
-    "definition": "規則；規章",
+    "definition": "規則",
     "pitch_accent": 1,
     "affix_type": "none",
     "lesson_id": "13",
@@ -11943,11 +11853,11 @@
     "pos": "noun"
   },
   {
-    "id": "072ede77-e0b6-40ed-9beb-25e5477975e6",
+    "id": "9ea854bb-7177-4dc6-a9d9-56a4c534d6c4",
     "raw_term": "説明します",
     "term": "説明します",
     "reading": "せつめいします",
-    "definition": "說明",
+    "definition": "說明；解釋",
     "pitch_accent": 6,
     "affix_type": "none",
     "lesson_id": "13",
@@ -11958,11 +11868,11 @@
     "pos": "verb"
   },
   {
-    "id": "9dff9242-8a04-4b96-b5a6-4254177ca2f6",
+    "id": "5d588edb-b1ca-4416-9a58-5fc069ab2358",
     "raw_term": "運転します",
     "term": "運転します",
     "reading": "うんてんします",
-    "definition": "操作；駕駛；運轉",
+    "definition": "開車；駕駛",
     "pitch_accent": 6,
     "affix_type": "none",
     "lesson_id": "13",
@@ -11973,7 +11883,7 @@
     "pos": "verb"
   },
   {
-    "id": "b6268994-c24f-4e62-85a9-f10217ad0277",
+    "id": "99580fe3-c9e2-4a2f-b610-902cc262df1a",
     "raw_term": "選挙",
     "term": "選挙",
     "reading": "せんきょ",
@@ -11985,11 +11895,11 @@
     "pos": "noun"
   },
   {
-    "id": "babe2d7e-3c7b-4c30-ab8a-da2c1fba115a",
+    "id": "e4041643-1935-4d78-9156-7f9986c05331",
     "raw_term": "チップ",
     "term": "チップ",
     "reading": "チップ",
-    "definition": "小費；賞錢",
+    "definition": "小費",
     "pitch_accent": 1,
     "affix_type": "none",
     "lesson_id": "13",
@@ -11997,11 +11907,11 @@
     "pos": "noun"
   },
   {
-    "id": "a3d60b5f-ec39-4abe-bb42-18f233ecbe02",
+    "id": "bdd4cce9-520f-4c80-9c15-f7d22c8bb799",
     "raw_term": "税金",
     "term": "税金",
     "reading": "ぜいきん",
-    "definition": "稅金",
+    "definition": "稅",
     "pitch_accent": 0,
     "affix_type": "none",
     "lesson_id": "13",
@@ -12009,11 +11919,11 @@
     "pos": "noun"
   },
   {
-    "id": "ef526b50-465d-4b5f-9820-a2f395b4f3f7",
+    "id": "908b14d1-bf6d-4cb8-849f-8ad527b3cbce",
     "raw_term": "守ります",
     "term": "守ります",
     "reading": "まもります",
-    "definition": "遵守；保衛；守護",
+    "definition": "遵守；守護",
     "pitch_accent": 4,
     "affix_type": "none",
     "lesson_id": "13",
@@ -12024,11 +11934,11 @@
     "pos": "verb"
   },
   {
-    "id": "7263f7fd-c1a5-43e2-9a88-a11e72589ea3",
+    "id": "569384bf-9562-4906-88d3-1c9bf3da509f",
     "raw_term": "持って行く",
     "term": "持って行く",
     "reading": "もっていく",
-    "definition": "拿去；帶去",
+    "definition": "帶去",
     "pitch_accent": -1,
     "affix_type": "none",
     "lesson_id": "13",
@@ -12036,11 +11946,11 @@
     "pos": "phrase"
   },
   {
-    "id": "2505fc8b-69de-4c88-976f-108e3b19e965",
+    "id": "a36de54c-72f2-4b95-800d-656c6694cf22",
     "raw_term": "パスワード",
     "term": "パスワード",
     "reading": "パスワード",
-    "definition": "暗號；(電腦)密碼",
+    "definition": "密碼",
     "pitch_accent": 3,
     "affix_type": "none",
     "lesson_id": "13",
@@ -12048,11 +11958,23 @@
     "pos": "noun"
   },
   {
-    "id": "c7c4835d-b075-49b4-8769-3fe6e4c6f36a",
+    "id": "29a16dc2-079e-4f0f-bb47-fc749b88acd0",
+    "raw_term": "玄関",
+    "term": "玄関",
+    "reading": "げんかん",
+    "definition": "玄關",
+    "pitch_accent": 1,
+    "affix_type": "none",
+    "lesson_id": "13",
+    "pos_raw": "名詞",
+    "pos": "noun"
+  },
+  {
+    "id": "b712303a-e667-4d91-8150-a85b59055348",
     "raw_term": "社長",
     "term": "社長",
     "reading": "しゃちょう",
-    "definition": "社長；總經理",
+    "definition": "經理；老闆",
     "pitch_accent": 0,
     "affix_type": "none",
     "lesson_id": "13",
@@ -12060,7 +11982,7 @@
     "pos": "noun"
   },
   {
-    "id": "d22abfe5-e3b6-4cdf-bec8-9599fa1ecdd1",
+    "id": "45d01645-90ef-4084-956c-f1914a6da1f1",
     "raw_term": "若い",
     "term": "若い",
     "reading": "わかい",
@@ -12072,7 +11994,7 @@
     "pos": "i_adj"
   },
   {
-    "id": "9adff63f-c216-4316-b813-2db393e4a322",
+    "id": "61561f87-ace7-40c5-97c4-4c1975ef64a6",
     "raw_term": "支払い",
     "term": "支払い",
     "reading": "しはらい",
@@ -12084,11 +12006,11 @@
     "pos": "noun"
   },
   {
-    "id": "be0f7a1c-a517-426e-9b29-f1e04cd5c67a",
+    "id": "da67bc2c-5ce3-416c-ae16-8c7e55e5f34d",
     "raw_term": "カード",
     "term": "カード",
     "reading": "カード",
-    "definition": "卡片",
+    "definition": "卡片；信用卡",
     "pitch_accent": 1,
     "affix_type": "none",
     "lesson_id": "13",
@@ -12096,11 +12018,11 @@
     "pos": "noun"
   },
   {
-    "id": "e2587b4c-cdab-44be-b9b2-3d57b4ff208f",
+    "id": "51393e21-0c55-4eec-b829-5ad7dfabf5ff",
     "raw_term": "中学校",
     "term": "中学校",
     "reading": "ちゅうがっこう",
-    "definition": "中學",
+    "definition": "中學；國中",
     "pitch_accent": 3,
     "affix_type": "none",
     "lesson_id": "13",
@@ -12108,19 +12030,7 @@
     "pos": "noun"
   },
   {
-    "id": "e02638f9-db2f-46a8-a1db-8a51d7c2aae0",
-    "raw_term": "中学",
-    "term": "中学",
-    "reading": "ちゅうがく",
-    "definition": "中學(略語)",
-    "pitch_accent": 1,
-    "affix_type": "none",
-    "lesson_id": "13",
-    "pos_raw": "名詞",
-    "pos": "noun"
-  },
-  {
-    "id": "28596da0-1347-4319-adf0-18d05bb7d173",
+    "id": "9e73f65e-40e0-4667-a23a-66f73918026c",
     "raw_term": "入学試験",
     "term": "入学試験",
     "reading": "にゅうがくしけん",
@@ -12132,11 +12042,11 @@
     "pos": "noun"
   },
   {
-    "id": "9b05a9de-d155-4c44-8a38-39000492081f",
+    "id": "236bcdf7-67c7-4c1c-b564-f55846e07c2c",
     "raw_term": "受けます",
     "term": "受けます",
     "reading": "うけます",
-    "definition": "接受；收；接",
+    "definition": "接受；遭受；參加(考試)",
     "pitch_accent": 3,
     "affix_type": "none",
     "lesson_id": "13",
@@ -12147,19 +12057,31 @@
     "pos": "verb"
   },
   {
-    "id": "3d2c7e25-cae7-4479-9f41-917a3f97c914",
+    "id": "8e0334d1-6443-431f-9d0e-e496c7ccc123",
+    "raw_term": "試験を受ける",
+    "term": "試験を受ける",
+    "reading": "しけんをうける",
+    "definition": "參加考試",
+    "pitch_accent": -1,
+    "affix_type": "none",
+    "lesson_id": "13",
+    "pos_raw": "詞組",
+    "pos": "phrase"
+  },
+  {
+    "id": "6f292639-5611-4d36-8c2a-7743b095d376",
     "raw_term": "健康",
     "term": "健康",
     "reading": "けんこう",
-    "definition": "健康；健康的",
+    "definition": "健康",
     "pitch_accent": 0,
     "affix_type": "none",
     "lesson_id": "13",
-    "pos_raw": "ナ形容詞",
-    "pos": "na_adj"
+    "pos_raw": "名詞",
+    "pos": "noun"
   },
   {
-    "id": "e3590f75-c99a-4aab-b002-ef6239bb610c",
+    "id": "19343bb8-b9d4-4066-a1b5-d6473cf48f94",
     "raw_term": "保険",
     "term": "保険",
     "reading": "ほけん",
@@ -12171,11 +12093,23 @@
     "pos": "noun"
   },
   {
-    "id": "5df4e2c0-3299-4359-b9e7-7bbfa637b269",
+    "id": "4222425d-3081-46a0-918f-426dcd5d3fb8",
+    "raw_term": "保険に入る",
+    "term": "保険に入る",
+    "reading": "ほけんにはいる",
+    "definition": "加入保險",
+    "pitch_accent": -1,
+    "affix_type": "none",
+    "lesson_id": "13",
+    "pos_raw": "詞組",
+    "pos": "phrase"
+  },
+  {
+    "id": "16a2d33f-b914-4a6f-a062-53d1bb1892fd",
     "raw_term": "信号",
     "term": "信号",
     "reading": "しんごう",
-    "definition": "交通號誌；信號",
+    "definition": "紅綠燈",
     "pitch_accent": 0,
     "affix_type": "none",
     "lesson_id": "13",
@@ -12183,11 +12117,11 @@
     "pos": "noun"
   },
   {
-    "id": "6e6efe03-8690-4ca4-b601-81e338eef033",
+    "id": "bcad0fc6-abad-408a-b80f-db865f080f86",
     "raw_term": "赤信号",
     "term": "赤信号",
     "reading": "あかしんごう",
-    "definition": "(交通號誌)紅燈",
+    "definition": "紅燈",
     "pitch_accent": 3,
     "affix_type": "none",
     "lesson_id": "13",
@@ -12195,11 +12129,11 @@
     "pos": "noun"
   },
   {
-    "id": "c101ce05-c598-453d-9329-a09eaf00af88",
+    "id": "689ff7ad-b7a6-4925-bf41-6dee68ffd522",
     "raw_term": "止まります",
     "term": "止まります",
     "reading": "とまります",
-    "definition": "停止；止住",
+    "definition": "停止；停留",
     "pitch_accent": 4,
     "affix_type": "none",
     "lesson_id": "13",
@@ -12210,11 +12144,11 @@
     "pos": "verb"
   },
   {
-    "id": "af9c2dc1-a468-4e72-9b40-9b2d716e9f04",
+    "id": "14a5cf25-87fe-4459-b2b9-fbf3e10977fd",
     "raw_term": "絵",
     "term": "絵",
     "reading": "え",
-    "definition": "圖；畫",
+    "definition": "繪畫",
     "pitch_accent": 1,
     "affix_type": "none",
     "lesson_id": "13",
@@ -12222,11 +12156,11 @@
     "pos": "noun"
   },
   {
-    "id": "84fdd150-7f70-4dc4-826d-cf00dfbf8681",
+    "id": "8c073379-a22c-4e90-9417-4268976a4d9c",
     "raw_term": "描きます",
     "term": "描きます",
     "reading": "かきます",
-    "definition": "畫(圖)",
+    "definition": "畫",
     "pitch_accent": 3,
     "affix_type": "none",
     "lesson_id": "13",
@@ -12237,11 +12171,11 @@
     "pos": "verb"
   },
   {
-    "id": "add897c2-7349-4e72-a407-e3200726144c",
+    "id": "1289f45a-843f-4fb2-b238-3caf779851ce",
     "raw_term": "趣味",
     "term": "趣味",
     "reading": "しゅみ",
-    "definition": "嗜好；愛好",
+    "definition": "興趣",
     "pitch_accent": 1,
     "affix_type": "none",
     "lesson_id": "13",
@@ -12249,11 +12183,11 @@
     "pos": "noun"
   },
   {
-    "id": "e3c1b6dd-50b1-461f-a763-6e8240c523fb",
+    "id": "459e6f6b-64fe-4ce1-8f2e-0932a89adea2",
     "raw_term": "将来",
     "term": "将来",
     "reading": "しょうらい",
-    "definition": "將來",
+    "definition": "將來；未來",
     "pitch_accent": 1,
     "affix_type": "none",
     "lesson_id": "13",
@@ -12261,7 +12195,7 @@
     "pos": "noun"
   },
   {
-    "id": "72fa1a5f-edf8-4b16-a15c-98c3b5911182",
+    "id": "92745fab-f0b8-4ebf-b80a-d7c29ae9bc8d",
     "raw_term": "外交官",
     "term": "外交官",
     "reading": "がいこうかん",
@@ -12273,11 +12207,11 @@
     "pos": "noun"
   },
   {
-    "id": "d4e2454e-13b3-4c34-a19e-80428bd5213e",
+    "id": "320f770b-1599-4bb5-8abc-dfe303a93c2f",
     "raw_term": "希望",
     "term": "希望",
     "reading": "きぼう",
-    "definition": "希望",
+    "definition": "願望；希望",
     "pitch_accent": 0,
     "affix_type": "none",
     "lesson_id": "13",
@@ -12285,19 +12219,31 @@
     "pos": "noun"
   },
   {
-    "id": "3f82d221-aa7d-429a-b911-13f2a07ccac7",
-    "raw_term": "研究者",
-    "term": "研究者",
-    "reading": "けんきゅうしゃ",
-    "definition": "研究員；研究人員",
-    "pitch_accent": 3,
+    "id": "fca07d0c-10d6-4e61-962b-de47ba3d8ac9",
+    "raw_term": "例のように",
+    "term": "例のように",
+    "reading": "れいのように",
+    "definition": "依照例示",
+    "pitch_accent": -1,
+    "affix_type": "none",
+    "lesson_id": "13",
+    "pos_raw": "詞組",
+    "pos": "phrase"
+  },
+  {
+    "id": "3f597fd3-f9d2-4d57-aa40-6a6c9974ebe8",
+    "raw_term": "ペア",
+    "term": "ペア",
+    "reading": "ペア",
+    "definition": "雙人小組；配對",
+    "pitch_accent": 1,
     "affix_type": "none",
     "lesson_id": "13",
     "pos_raw": "名詞",
     "pos": "noun"
   },
   {
-    "id": "6500903b-affa-4bff-994f-a8f5a6738b49",
+    "id": "66c783e6-943d-4030-8c28-f7efafbbd0ca",
     "raw_term": "職業",
     "term": "職業",
     "reading": "しょくぎょう",
@@ -12309,11 +12255,11 @@
     "pos": "noun"
   },
   {
-    "id": "b5e299e8-bc90-489b-94d9-d5f740fa7554",
+    "id": "a4c96f2f-bc59-4535-836a-57d1b6c43a34",
     "raw_term": "教師",
     "term": "教師",
     "reading": "きょうし",
-    "definition": "教師",
+    "definition": "教師；老師",
     "pitch_accent": 1,
     "affix_type": "none",
     "lesson_id": "13",
@@ -12321,7 +12267,19 @@
     "pos": "noun"
   },
   {
-    "id": "1b8b824d-100f-4c4e-bb39-75b0fa8adffc",
+    "id": "238bb0e8-77cc-48dc-b258-2037e8c22c44",
+    "raw_term": "研究者",
+    "term": "研究者",
+    "reading": "けんきゅうしゃ",
+    "definition": "研究人員",
+    "pitch_accent": 3,
+    "affix_type": "none",
+    "lesson_id": "13",
+    "pos_raw": "名詞",
+    "pos": "noun"
+  },
+  {
+    "id": "41cc4da3-8867-4655-975b-7f3ab7da0b82",
     "raw_term": "弁護士",
     "term": "弁護士",
     "reading": "べんごし",
@@ -12333,7 +12291,7 @@
     "pos": "noun"
   },
   {
-    "id": "ca4ef415-0c20-4d9e-ba76-b02d9acaee2f",
+    "id": "c5596f89-e0b5-4701-b36c-7f42d330b578",
     "raw_term": "デザイナー",
     "term": "デザイナー",
     "reading": "デザイナー",
@@ -12345,7 +12303,7 @@
     "pos": "noun"
   },
   {
-    "id": "a4b9f41c-7398-4c70-b970-64e3fd826b27",
+    "id": "2a130cbd-91db-4069-947a-178985dee25d",
     "raw_term": "警察官",
     "term": "警察官",
     "reading": "けいさつかん",
@@ -12357,23 +12315,11 @@
     "pos": "noun"
   },
   {
-    "id": "fd2d11c5-15cf-4f88-bc06-757d3b28cc5d",
-    "raw_term": "警官",
-    "term": "警官",
-    "reading": "けいかん",
-    "definition": "警官",
-    "pitch_accent": 0,
-    "affix_type": "none",
-    "lesson_id": "13",
-    "pos_raw": "名詞",
-    "pos": "noun"
-  },
-  {
-    "id": "b997af80-f6d8-40fa-a97c-0d77ff166940",
+    "id": "a5c345d4-9051-472d-9db5-4340190625b5",
     "raw_term": "エンジニア",
     "term": "エンジニア",
     "reading": "エンジニア",
-    "definition": "工程師；技師",
+    "definition": "工程師",
     "pitch_accent": 3,
     "affix_type": "none",
     "lesson_id": "13",
@@ -12381,11 +12327,11 @@
     "pos": "noun"
   },
   {
-    "id": "fc7e47e0-8555-4f96-b28e-b71979046b1b",
+    "id": "d91c1ed3-cea7-4025-a731-7b6e9a609f63",
     "raw_term": "宇宙飛行士",
     "term": "宇宙飛行士",
     "reading": "うちゅうひこうし",
-    "definition": "太空人；太空飛行員",
+    "definition": "太空人",
     "pitch_accent": 5,
     "affix_type": "none",
     "lesson_id": "13",
@@ -12393,7 +12339,7 @@
     "pos": "noun"
   },
   {
-    "id": "0aff34d6-56f5-437d-a67c-7fc2e14857be",
+    "id": "aa33376a-aa61-423e-951e-4098b172140b",
     "raw_term": "川",
     "term": "川",
     "reading": "かわ",
@@ -12405,19 +12351,19 @@
     "pos": "noun"
   },
   {
-    "id": "055986e8-bbb5-4657-9264-5636a4b5be79",
+    "id": "5df74d0a-ae89-4be0-8de9-ad09e3cfb0bd",
     "raw_term": "危ない",
     "term": "危ない",
     "reading": "あぶない",
-    "definition": "危險的；危急的",
-    "pitch_accent": 0,
+    "definition": "危險的",
+    "pitch_accent": 3,
     "affix_type": "none",
     "lesson_id": "13",
     "pos_raw": "イ形容詞",
     "pos": "i_adj"
   },
   {
-    "id": "c2f8be45-526c-4b8a-a4bb-b565b7fae5a1",
+    "id": "7f2c6f31-41e3-4ec0-b0c2-1430242c13b9",
     "raw_term": "復習します",
     "term": "復習します",
     "reading": "ふくしゅうします",
@@ -12432,19 +12378,31 @@
     "pos": "verb"
   },
   {
-    "id": "ca16b700-0ab1-4b0c-8d7e-c26a080a0693",
-    "raw_term": "その時",
-    "term": "その時",
-    "reading": "そのとき",
-    "definition": "那時；那時候",
-    "pitch_accent": 3,
+    "id": "c0f7e26c-795a-4cd7-9001-95a80f5662bb",
+    "raw_term": "習慣",
+    "term": "習慣",
+    "reading": "しゅうかん",
+    "definition": "習慣；習俗",
+    "pitch_accent": 0,
     "affix_type": "none",
     "lesson_id": "13",
-    "pos_raw": "副詞",
-    "pos": "adverb"
+    "pos_raw": "名詞",
+    "pos": "noun"
   },
   {
-    "id": "d87c032e-6373-4d89-a5c3-3f8e081e2b7b",
+    "id": "72ffd8c9-73fa-4b8d-86b3-7426a723ef2a",
+    "raw_term": "そのとき",
+    "term": "そのとき",
+    "reading": "そのとき",
+    "definition": "那時候",
+    "pitch_accent": -1,
+    "affix_type": "none",
+    "lesson_id": "13",
+    "pos_raw": "詞組",
+    "pos": "phrase"
+  },
+  {
+    "id": "457637e8-32fa-4195-ab9a-6e89366be1f6",
     "raw_term": "変",
     "term": "変",
     "reading": "へん",
@@ -12456,7 +12414,7 @@
     "pos": "na_adj"
   },
   {
-    "id": "2f02dba2-be86-4a68-b65f-fd605c291ae2",
+    "id": "0235f56c-21e6-4756-9c1f-f4990f458c4d",
     "raw_term": "乗り物",
     "term": "乗り物",
     "reading": "のりもの",
@@ -12468,11 +12426,11 @@
     "pos": "noun"
   },
   {
-    "id": "b01b9d60-b636-407e-bb64-66fd677ed760",
+    "id": "80681c54-02a9-4751-a49d-8e2552333fdd",
     "raw_term": "楽",
     "term": "楽",
     "reading": "らく",
-    "definition": "輕鬆；舒適；容易；簡單",
+    "definition": "輕鬆的",
     "pitch_accent": 2,
     "affix_type": "none",
     "lesson_id": "13",
@@ -12480,11 +12438,11 @@
     "pos": "na_adj"
   },
   {
-    "id": "cb13f0b7-39a2-4fc0-ab7f-2266a57ae6e2",
+    "id": "07814c88-3556-4a81-b020-f90c7d7142bf",
     "raw_term": "燃やします",
     "term": "燃やします",
     "reading": "もやします",
-    "definition": "燃燒；激發(鬥志等)",
+    "definition": "燃燒",
     "pitch_accent": 4,
     "affix_type": "none",
     "lesson_id": "13",
@@ -12495,23 +12453,26 @@
     "pos": "verb"
   },
   {
-    "id": "d7c304d3-e4f1-4cd5-88dd-aad6159b7ebe",
-    "raw_term": "リサイクル",
-    "term": "リサイクル",
-    "reading": "リサイクル",
-    "definition": "資源回收(再利用)",
-    "pitch_accent": 2,
+    "id": "6d832e31-92e9-4b35-b12f-e3c4ede21e01",
+    "raw_term": "リサイクルします",
+    "term": "リサイクルします",
+    "reading": "リサイクルします",
+    "definition": "回收",
+    "pitch_accent": 7,
     "affix_type": "none",
     "lesson_id": "13",
-    "pos_raw": "名詞",
-    "pos": "noun"
+    "dic_form": "リサイクルする",
+    "dic_form_reading": "リサイクルする",
+    "dic_form_pitch_accent": 2,
+    "pos_raw": "動詞",
+    "pos": "verb"
   },
   {
-    "id": "5c3083cf-0cd3-438f-b458-6bf8711ee5e7",
+    "id": "4fe78820-07e2-4c82-8f75-e02a66f83547",
     "raw_term": "瓶",
     "term": "瓶",
     "reading": "びん",
-    "definition": "瓶",
+    "definition": "玻璃瓶",
     "pitch_accent": 1,
     "affix_type": "none",
     "lesson_id": "13",
@@ -12519,11 +12480,11 @@
     "pos": "noun"
   },
   {
-    "id": "f2d08361-c04b-49a3-b1c4-582b83596dd2",
+    "id": "ab65dffd-36b5-40c0-820c-c84e2352b363",
     "raw_term": "缶",
     "term": "缶",
     "reading": "かん",
-    "definition": "罐；罐頭",
+    "definition": "鐵鋁罐",
     "pitch_accent": 1,
     "affix_type": "none",
     "lesson_id": "13",
@@ -12531,7 +12492,7 @@
     "pos": "noun"
   },
   {
-    "id": "fe1d4773-98ea-4439-a7bc-22f745d328cd",
+    "id": "02c047ec-92df-4fb2-9769-6fcc30985502",
     "raw_term": "ペットボトル",
     "term": "ペットボトル",
     "reading": "ペットボトル",
@@ -12543,11 +12504,11 @@
     "pos": "noun"
   },
   {
-    "id": "805a528c-e29c-4b83-82d6-514e13d8065a",
+    "id": "305c1d3b-3632-4a1d-a30f-7275ea0213d6",
     "raw_term": "比べます",
     "term": "比べます",
     "reading": "くらべます",
-    "definition": "比；比較",
+    "definition": "比較",
     "pitch_accent": 4,
     "affix_type": "none",
     "lesson_id": "13",
@@ -12558,11 +12519,11 @@
     "pos": "verb"
   },
   {
-    "id": "cc98d7b1-b55a-4333-998b-0f4a22148149",
+    "id": "bb5a9226-45b3-4e28-82fe-f8f65d893501",
     "raw_term": "葬式",
     "term": "葬式",
     "reading": "そうしき",
-    "definition": "(喪禮)葬禮；告別式",
+    "definition": "葬禮",
     "pitch_accent": 0,
     "affix_type": "none",
     "lesson_id": "13",
@@ -12570,26 +12531,149 @@
     "pos": "noun"
   },
   {
-    "id": "e0cf8ba2-b571-4dce-99da-9f7ec4211eba",
-    "raw_term": "読めます",
-    "term": "読めます",
-    "reading": "よめます",
-    "definition": "會唸；能看懂；能理解；值得看",
+    "id": "e38362e8-882b-462f-85a0-8c71a523c7b6",
+    "raw_term": "可燃ごみ",
+    "term": "可燃ごみ",
+    "reading": "かねんごみ",
+    "definition": "可燃垃圾；一般垃圾",
+    "pitch_accent": 2,
+    "affix_type": "none",
+    "lesson_id": "13",
+    "pos_raw": "名詞",
+    "pos": "noun"
+  },
+  {
+    "id": "5416afef-3f35-458f-9a6d-da4f4cf3d728",
+    "raw_term": "不燃ごみ",
+    "term": "不燃ごみ",
+    "reading": "ふねんごみ",
+    "definition": "不可燃垃圾；回收物",
+    "pitch_accent": 2,
+    "affix_type": "none",
+    "lesson_id": "13",
+    "pos_raw": "名詞",
+    "pos": "noun"
+  },
+  {
+    "id": "210c614b-f5e9-4b33-9784-0d00be233cf2",
+    "raw_term": "スチール",
+    "term": "スチール",
+    "reading": "スチール",
+    "definition": "鋼；鋼鐵製品",
+    "pitch_accent": 2,
+    "affix_type": "none",
+    "lesson_id": "13",
+    "pos_raw": "名詞",
+    "pos": "noun"
+  },
+  {
+    "id": "fb219ec8-c05f-4c16-9362-1f399c90fe64",
+    "raw_term": "アルミ",
+    "term": "アルミ",
+    "reading": "アルミ",
+    "definition": "鋁；鋁製品",
+    "pitch_accent": 0,
+    "affix_type": "none",
+    "lesson_id": "13",
+    "pos_raw": "名詞",
+    "pos": "noun"
+  },
+  {
+    "id": "6f6c9b98-539e-429d-90bf-b33917bbeda7",
+    "raw_term": "プラスチック",
+    "term": "プラスチック",
+    "reading": "プラスチック",
+    "definition": "塑膠；塑膠製品",
+    "pitch_accent": 4,
+    "affix_type": "none",
+    "lesson_id": "13",
+    "pos_raw": "名詞",
+    "pos": "noun"
+  },
+  {
+    "id": "92131446-c60e-4157-9b05-13474e468b97",
+    "raw_term": "空き缶",
+    "term": "空き缶",
+    "reading": "あきかん",
+    "definition": "空罐",
+    "pitch_accent": 0,
+    "affix_type": "none",
+    "lesson_id": "13",
+    "pos_raw": "名詞",
+    "pos": "noun"
+  },
+  {
+    "id": "542f31eb-5d65-4fed-806a-87cf1226fbcb",
+    "raw_term": "慣れます",
+    "term": "慣れます",
+    "reading": "なれます",
+    "definition": "習慣；熟悉",
     "pitch_accent": 3,
     "affix_type": "none",
-    "lesson_id": "14",
-    "dic_form": "読める",
-    "dic_form_reading": "よめる",
+    "lesson_id": "13",
+    "dic_form": "慣れる",
+    "dic_form_reading": "なれる",
     "dic_form_pitch_accent": 2,
     "pos_raw": "動詞",
     "pos": "verb"
   },
   {
-    "id": "75d873d3-5159-40d2-9c55-85b9263df7bb",
+    "id": "dec22187-4cf3-4b84-99c0-730d45cff530",
+    "raw_term": "ホストファミリー",
+    "term": "ホストファミリー",
+    "reading": "ホストファミリー",
+    "definition": "寄宿家庭",
+    "pitch_accent": 4,
+    "affix_type": "none",
+    "lesson_id": "13",
+    "pos_raw": "名詞",
+    "pos": "noun"
+  },
+  {
+    "id": "2aac4a90-14ff-42a2-b9cf-e202e41ec6b2",
+    "raw_term": "びっくりします",
+    "term": "びっくりします",
+    "reading": "びっくりします",
+    "definition": "驚訝；吃驚；嚇一跳",
+    "pitch_accent": 6,
+    "affix_type": "none",
+    "lesson_id": "13",
+    "dic_form": "びっくりする",
+    "dic_form_reading": "びっくりする",
+    "dic_form_pitch_accent": 3,
+    "pos_raw": "動詞",
+    "pos": "verb"
+  },
+  {
+    "id": "79d5cefb-15c9-43e8-82d2-3a2ac1c76397",
+    "raw_term": "コンテスト",
+    "term": "コンテスト",
+    "reading": "コンテスト",
+    "definition": "比賽",
+    "pitch_accent": 1,
+    "affix_type": "none",
+    "lesson_id": "13",
+    "pos_raw": "名詞",
+    "pos": "noun"
+  },
+  {
+    "id": "371ceac4-098a-46f2-9dfd-3890de5d89b8",
+    "raw_term": "丁寧",
+    "term": "丁寧",
+    "reading": "ていねい",
+    "definition": "有禮貌的；恭敬的；謹慎的",
+    "pitch_accent": 1,
+    "affix_type": "none",
+    "lesson_id": "13",
+    "pos_raw": "ナ形容詞",
+    "pos": "na_adj"
+  },
+  {
+    "id": "5b200256-a267-4de9-8265-667dcf0792a6",
     "raw_term": "できます",
     "term": "できます",
     "reading": "できます",
-    "definition": "(能力、可能性)能；會",
+    "definition": "能；會；可以；完成",
     "pitch_accent": 3,
     "affix_type": "none",
     "lesson_id": "14",
@@ -12600,35 +12684,11 @@
     "pos": "verb"
   },
   {
-    "id": "2cb596ee-1ae5-479f-8d96-e5197c8620e1",
-    "raw_term": "だいぶ",
-    "term": "だいぶ",
-    "reading": "だいぶ",
-    "definition": "很；甚；極",
-    "pitch_accent": 0,
-    "affix_type": "none",
-    "lesson_id": "14",
-    "pos_raw": "副詞",
-    "pos": "adverb"
-  },
-  {
-    "id": "1d34362a-5b2b-4a2e-864a-f0b3d35d6dbd",
-    "raw_term": "すごい",
-    "term": "すごい",
-    "reading": "すごい",
-    "definition": "(程度)驚人的；厲害的",
-    "pitch_accent": 2,
-    "affix_type": "none",
-    "lesson_id": "14",
-    "pos_raw": "イ形容詞",
-    "pos": "i_adj"
-  },
-  {
-    "id": "e6da8faa-fa57-45f7-b3ee-617f3c2f9a63",
+    "id": "2df87651-fc9b-4754-8834-49fc823ffd08",
     "raw_term": "ダンス",
     "term": "ダンス",
     "reading": "ダンス",
-    "definition": "舞蹈；跳舞",
+    "definition": "跳舞；舞蹈",
     "pitch_accent": 1,
     "affix_type": "none",
     "lesson_id": "14",
@@ -12636,23 +12696,11 @@
     "pos": "noun"
   },
   {
-    "id": "5bc668e5-7878-49dd-8ebd-2d20a4ca9e6e",
-    "raw_term": "インターネット",
-    "term": "インターネット",
-    "reading": "インターネット",
-    "definition": "(電腦)網際網路",
-    "pitch_accent": 5,
-    "affix_type": "none",
-    "lesson_id": "14",
-    "pos_raw": "名詞",
-    "pos": "noun"
-  },
-  {
-    "id": "0a58e4a4-eb4c-40e7-b43d-9355ca465169",
+    "id": "e418b698-76b2-4719-8bd2-de089aaf1a7a",
     "raw_term": "予約します",
     "term": "予約します",
     "reading": "よやくします",
-    "definition": "預約；預訂",
+    "definition": "預約",
     "pitch_accent": 5,
     "affix_type": "none",
     "lesson_id": "14",
@@ -12663,7 +12711,19 @@
     "pos": "verb"
   },
   {
-    "id": "fb421149-fadb-4f6b-b6a6-a9f025c17999",
+    "id": "b7c03bce-43ad-4f68-ac25-cab1a8d059b3",
+    "raw_term": "インターネット",
+    "term": "インターネット",
+    "reading": "インターネット",
+    "definition": "網路",
+    "pitch_accent": 5,
+    "affix_type": "none",
+    "lesson_id": "14",
+    "pos_raw": "名詞",
+    "pos": "noun"
+  },
+  {
+    "id": "f91e3390-996d-487a-9c61-6eb8f0802ca4",
     "raw_term": "美術館",
     "term": "美術館",
     "reading": "びじゅつかん",
@@ -12675,11 +12735,11 @@
     "pos": "noun"
   },
   {
-    "id": "c7b71fd4-45dd-4c37-8974-6335675d1483",
+    "id": "db54d0e2-d511-4f28-a0dd-44c33bdd673a",
     "raw_term": "コンサート",
     "term": "コンサート",
     "reading": "コンサート",
-    "definition": "音樂會；演奏會；演唱會",
+    "definition": "演唱會；音樂會",
     "pitch_accent": 1,
     "affix_type": "none",
     "lesson_id": "14",
@@ -12687,35 +12747,35 @@
     "pos": "noun"
   },
   {
-    "id": "b69d7dcd-a6a7-42c0-bc13-944ffd3545cd",
+    "id": "5fa446ca-9dee-4327-aaf0-d967e75374e9",
     "raw_term": "チケット",
     "term": "チケット",
     "reading": "チケット",
-    "definition": "票(車票、入場券等)",
-    "pitch_accent": 2,
+    "definition": "票",
+    "pitch_accent": 1,
     "affix_type": "none",
     "lesson_id": "14",
     "pos_raw": "名詞",
     "pos": "noun"
   },
   {
-    "id": "fd8e8be1-3bc0-4891-a131-17de2104e819",
-    "raw_term": "メートル",
+    "id": "36752bcd-a9ab-4fc0-879e-1e8626b022f9",
+    "raw_term": "～メートル",
     "term": "メートル",
     "reading": "メートル",
-    "definition": "公尺",
-    "pitch_accent": 0,
-    "affix_type": "none",
+    "definition": "～公尺",
+    "pitch_accent": -1,
+    "affix_type": "suffix",
     "lesson_id": "14",
-    "pos_raw": "名詞",
-    "pos": "noun"
+    "pos_raw": "後綴",
+    "pos": "suffix"
   },
   {
-    "id": "f55e6016-7115-4a3c-b2ca-6e0f33675a87",
+    "id": "c790ba1f-efa0-4b5b-8021-81be166313f6",
     "raw_term": "面接",
     "term": "面接",
     "reading": "めんせつ",
-    "definition": "面試；會面",
+    "definition": "面試",
     "pitch_accent": 0,
     "affix_type": "none",
     "lesson_id": "14",
@@ -12723,35 +12783,26 @@
     "pos": "noun"
   },
   {
-    "id": "258c20ab-6257-4cbc-bd5f-c7fe4aa503ef",
-    "raw_term": "求職",
-    "term": "求職",
-    "reading": "きゅうしょく",
-    "definition": "求職；找工作",
-    "pitch_accent": 0,
-    "affix_type": "none",
-    "lesson_id": "14",
-    "pos_raw": "名詞",
-    "pos": "noun"
-  },
-  {
-    "id": "d10b8648-5d30-40a5-80f3-bfdfc2041568",
-    "raw_term": "翻訳",
-    "term": "翻訳",
-    "reading": "ほんやく",
+    "id": "49bbb5ed-73d3-4dc7-8a4a-abd78a950af9",
+    "raw_term": "翻訳します",
+    "term": "翻訳します",
+    "reading": "ほんやくします",
     "definition": "翻譯",
-    "pitch_accent": 0,
+    "pitch_accent": 6,
     "affix_type": "none",
     "lesson_id": "14",
-    "pos_raw": "名詞",
-    "pos": "noun"
+    "dic_form": "翻訳する",
+    "dic_form_reading": "ほんやくする",
+    "dic_form_pitch_accent": 0,
+    "pos_raw": "動詞",
+    "pos": "verb"
   },
   {
-    "id": "6cbb145e-ff67-4e0e-b560-d8fa690b9551",
+    "id": "92157a1f-5299-4fc4-81ce-b07bcb50869b",
     "raw_term": "居酒屋",
     "term": "居酒屋",
     "reading": "いざかや",
-    "definition": "居酒屋；小酒館",
+    "definition": "居酒屋",
     "pitch_accent": 0,
     "affix_type": "none",
     "lesson_id": "14",
@@ -12759,23 +12810,11 @@
     "pos": "noun"
   },
   {
-    "id": "86a8f47e-f442-41ee-86d8-e44cf74a8663",
-    "raw_term": "夜遅く",
-    "term": "夜遅く",
-    "reading": "よるおそく",
-    "definition": "(時間)深夜",
-    "pitch_accent": -1,
-    "affix_type": "none",
-    "lesson_id": "14",
-    "pos_raw": "名詞",
-    "pos": "noun"
-  },
-  {
-    "id": "bf3f5ef3-75cb-4389-8681-ab9d6e4abe7e",
+    "id": "f5151855-c104-43a7-8fdf-bb8d7620d6aa",
     "raw_term": "運びます",
     "term": "運びます",
     "reading": "はこびます",
-    "definition": "運送；搬送",
+    "definition": "載運；運送",
     "pitch_accent": 4,
     "affix_type": "none",
     "lesson_id": "14",
@@ -12786,11 +12825,11 @@
     "pos": "verb"
   },
   {
-    "id": "43c7e079-d2e1-42ce-ab98-c6e86b1745b3",
+    "id": "72078187-1e9e-4f93-93dc-3d4886546ea4",
     "raw_term": "～泊",
     "term": "泊",
     "reading": "はく",
-    "definition": "(…天)～夜",
+    "definition": "～夜；～晚",
     "pitch_accent": -1,
     "affix_type": "suffix",
     "lesson_id": "14",
@@ -12798,11 +12837,11 @@
     "pos": "suffix"
   },
   {
-    "id": "b32f8250-2e12-433f-b93b-4d0fda68f9aa",
+    "id": "21be691a-03d6-443e-bb8d-7c45cd41850c",
     "raw_term": "インスタントラーメン",
     "term": "インスタントラーメン",
     "reading": "インスタントラーメン",
-    "definition": "速食麵；泡麵",
+    "definition": "泡麵",
     "pitch_accent": 7,
     "affix_type": "none",
     "lesson_id": "14",
@@ -12810,7 +12849,7 @@
     "pos": "noun"
   },
   {
-    "id": "9b58eec2-d9c6-4fea-b472-ce203bbaa9ab",
+    "id": "56d7a7d8-b8d6-46ef-b298-63127bab5e2a",
     "raw_term": "簡単",
     "term": "簡単",
     "reading": "かんたん",
@@ -12822,11 +12861,11 @@
     "pos": "na_adj"
   },
   {
-    "id": "79e9a279-adbe-457f-b416-cbe4c6dbf15b",
+    "id": "f6f10118-34fe-4357-861c-610bc17af805",
     "raw_term": "セール",
     "term": "セール",
     "reading": "セール",
-    "definition": "大減價；特賣",
+    "definition": "促銷；銷售",
     "pitch_accent": 1,
     "affix_type": "none",
     "lesson_id": "14",
@@ -12834,11 +12873,11 @@
     "pos": "noun"
   },
   {
-    "id": "8bcc4c0b-1aca-4cbb-b787-db29e10d4cd3",
+    "id": "3f5c07bc-f7d2-46a4-beb6-99d4c5a3b62b",
     "raw_term": "品物",
     "term": "品物",
     "reading": "しなもの",
-    "definition": "商品",
+    "definition": "物品；商品",
     "pitch_accent": 0,
     "affix_type": "none",
     "lesson_id": "14",
@@ -12846,11 +12885,11 @@
     "pos": "noun"
   },
   {
-    "id": "2d77a01a-e2a5-4865-a97e-db4a447b019b",
+    "id": "f6a42032-83d8-4114-83ce-2c8473137d1e",
     "raw_term": "聞き取ります",
     "term": "聞き取ります",
     "reading": "ききとります",
-    "definition": "聽取",
+    "definition": "聽懂；聽取",
     "pitch_accent": 5,
     "affix_type": "none",
     "lesson_id": "14",
@@ -12861,7 +12900,7 @@
     "pos": "verb"
   },
   {
-    "id": "dd4b13b0-0741-491b-b4be-6f5bd6730841",
+    "id": "df4973bf-8f1a-41ed-a5f5-26f2c041a948",
     "raw_term": "人々",
     "term": "人々",
     "reading": "ひとびと",
@@ -12873,11 +12912,11 @@
     "pos": "noun"
   },
   {
-    "id": "4c34e77b-35d2-4dad-9c23-aa4795fd4139",
+    "id": "3ac0228e-6de1-4c07-b051-1066e2dbbc5f",
     "raw_term": "もし",
     "term": "もし",
     "reading": "もし",
-    "definition": "假使；如果",
+    "definition": "如果",
     "pitch_accent": 1,
     "affix_type": "none",
     "lesson_id": "14",
@@ -12885,11 +12924,11 @@
     "pos": "adverb"
   },
   {
-    "id": "1a5159c2-6b14-4dc6-bd98-349209adbd3f",
-    "raw_term": "お金持ち",
-    "term": "お金持ち",
-    "reading": "おかねもち",
-    "definition": "有錢人",
+    "id": "d9e9095a-77e8-4972-9414-daaad13a1cf3",
+    "raw_term": "金持ち",
+    "term": "金持ち",
+    "reading": "かねもち",
+    "definition": "有錢人；富人",
     "pitch_accent": 3,
     "affix_type": "none",
     "lesson_id": "14",
@@ -12897,7 +12936,7 @@
     "pos": "noun"
   },
   {
-    "id": "7f493a12-fb7d-4e00-9546-fb5797c76af3",
+    "id": "18ab5a6d-daca-41d9-b6c7-d04642940780",
     "raw_term": "出かけます",
     "term": "出かけます",
     "reading": "でかけます",
@@ -12912,19 +12951,19 @@
     "pos": "verb"
   },
   {
-    "id": "ada9b2b9-5bb1-4ab9-80fc-b590c2df4e74",
-    "raw_term": "道",
-    "term": "道",
-    "reading": "みち",
-    "definition": "道路",
-    "pitch_accent": 0,
+    "id": "6c7e1b80-5e43-4c23-b38c-ca21f953d8d9",
+    "raw_term": "遊びに行く",
+    "term": "遊びに行く",
+    "reading": "あそびにいく",
+    "definition": "去玩",
+    "pitch_accent": -1,
     "affix_type": "none",
     "lesson_id": "14",
-    "pos_raw": "名詞",
-    "pos": "noun"
+    "pos_raw": "詞組",
+    "pos": "phrase"
   },
   {
-    "id": "5912b919-01bc-40ea-b7c0-358c05c6f057",
+    "id": "f9217c07-d80e-4663-bc6a-02fc76439698",
     "raw_term": "交番",
     "term": "交番",
     "reading": "こうばん",
@@ -12936,11 +12975,23 @@
     "pos": "noun"
   },
   {
-    "id": "17306f32-7339-41db-9751-e926ee3f457e",
+    "id": "439adb8d-5d63-4940-a2d9-c9654aed4469",
+    "raw_term": "道",
+    "term": "道",
+    "reading": "みち",
+    "definition": "道路",
+    "pitch_accent": 0,
+    "affix_type": "none",
+    "lesson_id": "14",
+    "pos_raw": "名詞",
+    "pos": "noun"
+  },
+  {
+    "id": "ad44c697-2b92-435f-9c6f-df75af3e88cf",
     "raw_term": "熱",
     "term": "熱",
     "reading": "ねつ",
-    "definition": "發燒；熱；熱度",
+    "definition": "發燒症狀",
     "pitch_accent": 2,
     "affix_type": "none",
     "lesson_id": "14",
@@ -12948,7 +12999,7 @@
     "pos": "noun"
   },
   {
-    "id": "e596c463-aa91-4168-b714-55b59b21b920",
+    "id": "f2442d09-3a43-4eb5-8a35-ec9d48f7451b",
     "raw_term": "熱がある",
     "term": "熱がある",
     "reading": "ねつがある",
@@ -12960,7 +13011,7 @@
     "pos": "phrase"
   },
   {
-    "id": "18932798-8720-4197-a002-044994e6f3ef",
+    "id": "72055e7b-c7a1-4fcf-bc37-67f6fbd9d2b6",
     "raw_term": "卒業します",
     "term": "卒業します",
     "reading": "そつぎょうします",
@@ -12975,7 +13026,7 @@
     "pos": "verb"
   },
   {
-    "id": "34a750bb-6323-4086-94ba-fa0a8ec86936",
+    "id": "8c5f7982-7f84-47d7-96a1-dc8a4c099f55",
     "raw_term": "すぐ",
     "term": "すぐ",
     "reading": "すぐ",
@@ -12987,7 +13038,19 @@
     "pos": "adverb"
   },
   {
-    "id": "dc7c5bac-54e7-4c37-8f3e-98cbce349d72",
+    "id": "00a8e1b6-a326-477b-9a97-743e4419c232",
+    "raw_term": "研究計画",
+    "term": "研究計画",
+    "reading": "けんきゅうけいかく",
+    "definition": "研究計畫",
+    "pitch_accent": 5,
+    "affix_type": "none",
+    "lesson_id": "14",
+    "pos_raw": "名詞",
+    "pos": "noun"
+  },
+  {
+    "id": "64fad9db-a96e-4cda-8916-c3f0db0f7bc4",
     "raw_term": "計画",
     "term": "計画",
     "reading": "けいかく",
@@ -12999,11 +13062,11 @@
     "pos": "noun"
   },
   {
-    "id": "0f8dcf7c-4718-459b-8d9c-69878a4a7ff7",
+    "id": "a58c5289-cbe2-4d39-87b9-c0afe59cfb86",
     "raw_term": "約束",
     "term": "約束",
     "reading": "やくそく",
-    "definition": "約定；約會",
+    "definition": "約定",
     "pitch_accent": 0,
     "affix_type": "none",
     "lesson_id": "14",
@@ -13011,11 +13074,11 @@
     "pos": "noun"
   },
   {
-    "id": "703c960b-adb6-445b-8160-3dfede69deb8",
+    "id": "586661ae-9d02-4e84-bd06-10f9a12141ce",
     "raw_term": "拾います",
     "term": "拾います",
     "reading": "ひろいます",
-    "definition": "拾起；撿起",
+    "definition": "撿起；撿到",
     "pitch_accent": 4,
     "affix_type": "none",
     "lesson_id": "14",
@@ -13026,100 +13089,46 @@
     "pos": "verb"
   },
   {
-    "id": "93650d77-6e64-4fde-9c7d-6a5d67725155",
-    "raw_term": "無くします",
-    "term": "無くします",
+    "id": "9d767ad1-d36e-4566-9aae-ac4586add81d",
+    "raw_term": "失くします",
+    "term": "失くします",
     "reading": "なくします",
-    "definition": "丟失；喪失",
+    "definition": "弄丟；遺失",
     "pitch_accent": 4,
     "affix_type": "none",
     "lesson_id": "14",
-    "dic_form": "無くす",
+    "dic_form": "失くす",
     "dic_form_reading": "なくす",
     "dic_form_pitch_accent": 0,
     "pos_raw": "動詞",
     "pos": "verb"
   },
   {
-    "id": "22a0b91d-79d8-420f-b50c-e517e6451a8a",
-    "raw_term": "目",
-    "term": "目",
-    "reading": "め",
-    "definition": "眼睛",
-    "pitch_accent": 1,
-    "affix_type": "none",
-    "lesson_id": "15",
-    "pos_raw": "名詞",
-    "pos": "noun"
-  },
-  {
-    "id": "fd8dfe28-de06-4223-9ab1-e56127830ac1",
-    "raw_term": "角",
-    "term": "角",
-    "reading": "かど",
-    "definition": "(道路的)轉角；稜角",
-    "pitch_accent": 1,
-    "affix_type": "none",
-    "lesson_id": "15",
-    "pos_raw": "名詞",
-    "pos": "noun"
-  },
-  {
-    "id": "af8ea1ad-fe57-402c-b448-329a6eafccd9",
-    "raw_term": "左",
-    "term": "左",
-    "reading": "ひだり",
-    "definition": "左；左邊",
+    "id": "bd4c9ca7-cad6-4c8f-a543-3e9f91d61746",
+    "raw_term": "だいぶ",
+    "term": "だいぶ",
+    "reading": "だいぶ",
+    "definition": "相當；頗",
     "pitch_accent": 0,
     "affix_type": "none",
-    "lesson_id": "15",
-    "pos_raw": "名詞",
-    "pos": "noun"
-  },
-  {
-    "id": "d3c1efa3-4c5a-4fd6-806b-99fd14975016",
-    "raw_term": "曲がります",
-    "term": "曲がります",
-    "reading": "まがります",
-    "definition": "轉彎；拐彎；彎；彎曲",
-    "pitch_accent": 4,
-    "affix_type": "none",
-    "lesson_id": "15",
-    "dic_form": "曲がる",
-    "dic_form_reading": "まがる",
-    "dic_form_pitch_accent": 0,
-    "pos_raw": "動詞",
-    "pos": "verb"
-  },
-  {
-    "id": "a552631f-456f-45ef-8f29-59b919b80dd2",
-    "raw_term": "まっすぐ",
-    "term": "まっすぐ",
-    "reading": "まっすぐ",
-    "definition": "筆直；直接",
-    "pitch_accent": 3,
-    "affix_type": "none",
-    "lesson_id": "15",
+    "lesson_id": "14",
     "pos_raw": "副詞",
     "pos": "adverb"
   },
   {
-    "id": "f2b23410-3bfa-4e49-9723-a58a63c40594",
-    "raw_term": "見えます",
-    "term": "見えます",
-    "reading": "みえます",
-    "definition": "看得見",
-    "pitch_accent": 3,
+    "id": "224581df-79e4-4b5a-a746-87ca32703eb6",
+    "raw_term": "すごい",
+    "term": "すごい",
+    "reading": "すごい",
+    "definition": "厲害的；令人 吃驚的",
+    "pitch_accent": 2,
     "affix_type": "none",
-    "lesson_id": "15",
-    "dic_form": "見える",
-    "dic_form_reading": "みえる",
-    "dic_form_pitch_accent": 2,
-    "pos_raw": "動詞",
-    "pos": "verb"
+    "lesson_id": "14",
+    "pos_raw": "イ形容詞",
+    "pos": "i_adj"
   },
   {
-    "id": "bad81a30-5c4e-418a-adb4-792da8b3c2d5",
+    "id": "12a978e9-5f22-4c88-99ea-7d9d392cd24f",
     "raw_term": "倒します",
     "term": "倒します",
     "reading": "たおします",
@@ -13134,11 +13143,11 @@
     "pos": "verb"
   },
   {
-    "id": "6be9e7a5-5f3c-4f73-ad50-3e776d6e74fe",
+    "id": "c2d8a810-50f5-41c8-9de2-0808425f0f22",
     "raw_term": "倒れます",
     "term": "倒れます",
     "reading": "たおれます",
-    "definition": "倒；塌；倒閉；病倒",
+    "definition": "倒下",
     "pitch_accent": 4,
     "affix_type": "none",
     "lesson_id": "15",
@@ -13149,11 +13158,11 @@
     "pos": "verb"
   },
   {
-    "id": "f750e522-f317-4580-8b8b-3ad85e1c325f",
+    "id": "2900c0d9-1bab-48c6-bf41-4cbea2401fd9",
     "raw_term": "閉めます",
     "term": "閉めます",
     "reading": "しめます",
-    "definition": "關閉；關上",
+    "definition": "關閉(門、窗)",
     "pitch_accent": 3,
     "affix_type": "none",
     "lesson_id": "15",
@@ -13164,11 +13173,11 @@
     "pos": "verb"
   },
   {
-    "id": "253544f3-5b3f-49a2-93f3-2a535359bf2e",
+    "id": "7a9b3513-93bf-4739-b37e-3ff3bb1764bd",
     "raw_term": "電気",
     "term": "電気",
     "reading": "でんき",
-    "definition": "電燈；電能；電力",
+    "definition": "電力、電燈",
     "pitch_accent": 1,
     "affix_type": "none",
     "lesson_id": "15",
@@ -13176,11 +13185,11 @@
     "pos": "noun"
   },
   {
-    "id": "466b4aaf-adf0-4ecd-9513-8db1f4d84f00",
+    "id": "5505730e-c266-455e-99e4-e54e2e8ba3ff",
     "raw_term": "つけます",
     "term": "つけます",
     "reading": "つけます",
-    "definition": "點燃(火)；開啟；啟動(冷氣等電器)",
+    "definition": "打開(電器)",
     "pitch_accent": 3,
     "affix_type": "none",
     "lesson_id": "15",
@@ -13191,11 +13200,11 @@
     "pos": "verb"
   },
   {
-    "id": "1b235a37-e2af-47eb-a8ba-857c5064d370",
+    "id": "d8f1a3a4-609e-487b-b8ec-f8e80a70198d",
     "raw_term": "つきます",
     "term": "つきます",
     "reading": "つきます",
-    "definition": "(火、燈)點著；點亮；(電器)開啟",
+    "definition": "(電器)開",
     "pitch_accent": 3,
     "affix_type": "none",
     "lesson_id": "15",
@@ -13206,11 +13215,11 @@
     "pos": "verb"
   },
   {
-    "id": "5113c0f4-b52b-4c37-a091-1b700fc9cd88",
+    "id": "3631f4e5-6d37-429e-9d5c-2ea07f12dd86",
     "raw_term": "消します",
     "term": "消します",
     "reading": "けします",
-    "definition": "弄熄；消除；關掉(電器等)",
+    "definition": "關閉(電器)",
     "pitch_accent": 3,
     "affix_type": "none",
     "lesson_id": "15",
@@ -13221,11 +13230,11 @@
     "pos": "verb"
   },
   {
-    "id": "35568b7a-f808-4895-ae48-be2a43c36c07",
+    "id": "d9ed48c8-10c8-426c-8be9-de7161d9b471",
     "raw_term": "消えます",
     "term": "消えます",
     "reading": "きえます",
-    "definition": "熄滅；消失",
+    "definition": "(電器)關",
     "pitch_accent": 3,
     "affix_type": "none",
     "lesson_id": "15",
@@ -13236,11 +13245,11 @@
     "pos": "verb"
   },
   {
-    "id": "7e1a8429-9292-46f7-b5d6-d9dabf442ea4",
+    "id": "1034886a-eff1-4dcf-bcc6-25547af82627",
     "raw_term": "止めます",
     "term": "止めます",
     "reading": "とめます",
-    "definition": "停下；止住；阻止",
+    "definition": "停下；停止；阻止",
     "pitch_accent": 3,
     "affix_type": "none",
     "lesson_id": "15",
@@ -13251,11 +13260,11 @@
     "pos": "verb"
   },
   {
-    "id": "e7eb3ab2-68f5-4cca-9f0e-b13e544f501f",
-    "raw_term": "鍵が掛かる",
-    "term": "鍵が掛かる",
+    "id": "713d2782-5853-442f-9a01-0738096a72e4",
+    "raw_term": "鍵がかかる",
+    "term": "鍵がかかる",
     "reading": "かぎがかかる",
-    "definition": "上(鎖)",
+    "definition": "鎖(著)",
     "pitch_accent": -1,
     "affix_type": "none",
     "lesson_id": "15",
@@ -13263,11 +13272,11 @@
     "pos": "phrase"
   },
   {
-    "id": "e9fc2cb2-4e06-4e52-9c97-45e439d8bb67",
-    "raw_term": "鍵を掛ける",
-    "term": "鍵を掛ける",
+    "id": "28500c2c-4cdb-46d0-b519-57c074c52439",
+    "raw_term": "鍵をかける",
+    "term": "鍵をかける",
     "reading": "かぎをかける",
-    "definition": "鎖(鑰匙)",
+    "definition": "上鎖",
     "pitch_accent": -1,
     "affix_type": "none",
     "lesson_id": "15",
@@ -13275,11 +13284,11 @@
     "pos": "phrase"
   },
   {
-    "id": "c366d934-406a-4f56-b266-b8df23dc7e7a",
+    "id": "7224f7a6-adc2-4ab5-bd9b-fe66758a98d0",
     "raw_term": "壊れます",
     "term": "壊れます",
     "reading": "こわれます",
-    "definition": "壞；報銷；碎；倒塌",
+    "definition": "壞掉",
     "pitch_accent": 4,
     "affix_type": "none",
     "lesson_id": "15",
@@ -13290,11 +13299,11 @@
     "pos": "verb"
   },
   {
-    "id": "e44a8d5a-2a3b-4532-9a7f-bfcd768f5504",
+    "id": "cee4ce2d-2ae7-4c06-b46e-090e30c9439d",
     "raw_term": "壊します",
     "term": "壊します",
     "reading": "こわします",
-    "definition": "弄壞；損毀；損傷",
+    "definition": "弄壞",
     "pitch_accent": 4,
     "affix_type": "none",
     "lesson_id": "15",
@@ -13305,11 +13314,11 @@
     "pos": "verb"
   },
   {
-    "id": "45e0f819-ae50-441e-b33d-1abf92e66074",
+    "id": "3d7a7b61-0b9b-4fe5-a189-1f8301ee5f68",
     "raw_term": "動きます",
     "term": "動きます",
     "reading": "うごきます",
-    "definition": "動；移動；行動；機器(運轉)",
+    "definition": "動；運作",
     "pitch_accent": 4,
     "affix_type": "none",
     "lesson_id": "15",
@@ -13320,7 +13329,7 @@
     "pos": "verb"
   },
   {
-    "id": "d9c17dfe-eb9e-426f-bcc9-38fd8b25780c",
+    "id": "d8e0b813-c821-4763-b410-de96147a971c",
     "raw_term": "咲きます",
     "term": "咲きます",
     "reading": "さきます",
@@ -13335,11 +13344,11 @@
     "pos": "verb"
   },
   {
-    "id": "1bd3be38-ac5e-4ae1-ba82-625574c27953",
+    "id": "0412eb4e-557c-4ae6-bcce-a83f598e0e7d",
     "raw_term": "落ちます",
     "term": "落ちます",
     "reading": "おちます",
-    "definition": "落下；遺失；降低；減弱；低落",
+    "definition": "掉下；掉落",
     "pitch_accent": 3,
     "affix_type": "none",
     "lesson_id": "15",
@@ -13350,11 +13359,11 @@
     "pos": "verb"
   },
   {
-    "id": "eac5b136-be59-44a9-9685-995e968d7e51",
+    "id": "7f013a2c-fa0e-414e-8282-30c7614f0eaa",
     "raw_term": "窓",
     "term": "窓",
     "reading": "まど",
-    "definition": "窗子；窗戶",
+    "definition": "窗戶",
     "pitch_accent": 1,
     "affix_type": "none",
     "lesson_id": "15",
@@ -13362,11 +13371,11 @@
     "pos": "noun"
   },
   {
-    "id": "a3df6db3-d19d-4466-b1d5-00d7ef1a4fef",
+    "id": "cc420161-9e72-4df7-9491-b74732b99a31",
     "raw_term": "火",
     "term": "火",
     "reading": "ひ",
-    "definition": "火；火苗",
+    "definition": "火",
     "pitch_accent": 1,
     "affix_type": "none",
     "lesson_id": "15",
@@ -13374,11 +13383,26 @@
     "pos": "noun"
   },
   {
-    "id": "893a5fef-fe79-4c1d-a9f0-62e040fd78e9",
+    "id": "2c22e15c-10cf-4e18-9fbb-4fecc605150a",
+    "raw_term": "見えます",
+    "term": "見えます",
+    "reading": "みえます",
+    "definition": "看得到",
+    "pitch_accent": 3,
+    "affix_type": "none",
+    "lesson_id": "15",
+    "dic_form": "見える",
+    "dic_form_reading": "みえる",
+    "dic_form_pitch_accent": 2,
+    "pos_raw": "動詞",
+    "pos": "verb"
+  },
+  {
+    "id": "dc517fde-ee91-459d-b221-b04410cc7879",
     "raw_term": "聞こえます",
     "term": "聞こえます",
     "reading": "きこえます",
-    "definition": "聽見；聽得見",
+    "definition": "聽得到",
     "pitch_accent": 4,
     "affix_type": "none",
     "lesson_id": "15",
@@ -13389,11 +13413,11 @@
     "pos": "verb"
   },
   {
-    "id": "73178627-78c1-45dc-b567-09f127a7a0cb",
+    "id": "235b350d-5d33-4185-a05f-b3b436e7a421",
     "raw_term": "音",
     "term": "音",
     "reading": "おと",
-    "definition": "音；聲音",
+    "definition": "(物體的)聲音",
     "pitch_accent": 2,
     "affix_type": "none",
     "lesson_id": "15",
@@ -13401,11 +13425,11 @@
     "pos": "noun"
   },
   {
-    "id": "7d515778-1cb7-463d-901c-719214298980",
+    "id": "838cc198-c213-4bbf-983d-aa7b9916b08a",
     "raw_term": "声",
     "term": "声",
     "reading": "こえ",
-    "definition": "(人或動物的)聲音",
+    "definition": "(人、動物的)聲音",
     "pitch_accent": 1,
     "affix_type": "none",
     "lesson_id": "15",
@@ -13413,11 +13437,11 @@
     "pos": "noun"
   },
   {
-    "id": "d8271cf9-0340-47ab-ae31-b79d38a5d936",
+    "id": "5776cd2b-40d0-4f0d-8f90-e6d41ac7c560",
     "raw_term": "匂い",
     "term": "匂い",
     "reading": "におい",
-    "definition": "(嗅覺)味道；氣味",
+    "definition": "味道(嗅覺)；氣味",
     "pitch_accent": 2,
     "affix_type": "none",
     "lesson_id": "15",
@@ -13425,11 +13449,11 @@
     "pos": "noun"
   },
   {
-    "id": "2e5e7b06-530b-4925-b5cd-b076c136c8ab",
+    "id": "f0629a10-6eff-421b-9d2c-65c53093a611",
     "raw_term": "味",
     "term": "味",
     "reading": "あじ",
-    "definition": "(味覺)味道；滋味",
+    "definition": "味道(味覺)",
     "pitch_accent": 0,
     "affix_type": "none",
     "lesson_id": "15",
@@ -13437,11 +13461,11 @@
     "pos": "noun"
   },
   {
-    "id": "53e58be5-0954-4b51-9b26-8130ba6f7a64",
-    "raw_term": "～がする",
-    "term": "～がする",
-    "reading": "～がする",
-    "definition": "(味道、聲音等)發出；(狀態等)呈現",
+    "id": "32cf29f6-81ed-44fa-9b10-7ffdf257c6a2",
+    "raw_term": "匂いがする",
+    "term": "匂いがする",
+    "reading": "においがする",
+    "definition": "聞到；有味道(嗅覺)",
     "pitch_accent": -1,
     "affix_type": "none",
     "lesson_id": "15",
@@ -13449,19 +13473,31 @@
     "pos": "phrase"
   },
   {
-    "id": "ed640c1c-d7e8-48ec-88f9-5621144ebe78",
-    "raw_term": "太鼓",
-    "term": "太鼓",
-    "reading": "たいこ",
-    "definition": "太鼓；(中式、日式)大鼓",
-    "pitch_accent": 0,
+    "id": "40a5a6f5-72b6-4e55-bbc4-3503ddf22700",
+    "raw_term": "味がする",
+    "term": "味がする",
+    "reading": "あじがする",
+    "definition": "嚐到；有味道(味覺)",
+    "pitch_accent": -1,
     "affix_type": "none",
     "lesson_id": "15",
-    "pos_raw": "名詞",
-    "pos": "noun"
+    "pos_raw": "詞組",
+    "pos": "phrase"
   },
   {
-    "id": "c3c16e64-0e41-4a70-9503-da4fb5a19942",
+    "id": "ef252ca1-1b9e-49b3-a242-baba871cf5dd",
+    "raw_term": "音がする",
+    "term": "音がする",
+    "reading": "おとがする",
+    "definition": "聽到；有聲音",
+    "pitch_accent": -1,
+    "affix_type": "none",
+    "lesson_id": "15",
+    "pos_raw": "詞組",
+    "pos": "phrase"
+  },
+  {
+    "id": "9887bdfe-fff5-4b48-9265-a620fb7e5d6e",
     "raw_term": "レモン",
     "term": "レモン",
     "reading": "レモン",
@@ -13473,11 +13509,11 @@
     "pos": "noun"
   },
   {
-    "id": "288420ae-94e5-4449-9b7d-52065fffda10",
+    "id": "aeabe987-4570-4347-9960-dc3d480366ff",
     "raw_term": "タイカレー",
     "term": "タイカレー",
     "reading": "タイカレー",
-    "definition": "泰國咖哩(綠咖哩、紅咖哩等)",
+    "definition": "泰式咖哩",
     "pitch_accent": 3,
     "affix_type": "none",
     "lesson_id": "15",
@@ -13485,11 +13521,11 @@
     "pos": "noun"
   },
   {
-    "id": "a45c9900-e72e-4db1-9431-35ab9e410b7e",
+    "id": "10d066a0-1ccb-4418-9d6c-a2d57c886ed8",
     "raw_term": "甘い",
     "term": "甘い",
     "reading": "あまい",
-    "definition": "甜的；有甜味的",
+    "definition": "甜的；天真的",
     "pitch_accent": 0,
     "affix_type": "none",
     "lesson_id": "15",
@@ -13497,7 +13533,7 @@
     "pos": "i_adj"
   },
   {
-    "id": "07367823-ff93-44ad-b737-688be41ecc7c",
+    "id": "e1b0cb07-37a6-401d-b631-0b3e2eaa98fb",
     "raw_term": "辛い",
     "term": "辛い",
     "reading": "からい",
@@ -13509,31 +13545,7 @@
     "pos": "i_adj"
   },
   {
-    "id": "130698b8-89f6-46cc-9d03-a6be36578bdf",
-    "raw_term": "苦い",
-    "term": "苦い",
-    "reading": "にがい",
-    "definition": "苦的",
-    "pitch_accent": 2,
-    "affix_type": "none",
-    "lesson_id": "15",
-    "pos_raw": "イ形容詞",
-    "pos": "i_adj"
-  },
-  {
-    "id": "12fd0867-c23c-44ce-ba06-0d259b8837e7",
-    "raw_term": "酸っぱい",
-    "term": "酸っぱい",
-    "reading": "すっぱい",
-    "definition": "酸的",
-    "pitch_accent": 3,
-    "affix_type": "none",
-    "lesson_id": "15",
-    "pos_raw": "イ形容詞",
-    "pos": "i_adj"
-  },
-  {
-    "id": "aec1df36-6206-477f-9531-e257df13aacd",
+    "id": "0f2b16eb-a388-4c43-9918-afa1a626bb80",
     "raw_term": "塩辛い",
     "term": "塩辛い",
     "reading": "しおからい",
@@ -13545,7 +13557,31 @@
     "pos": "i_adj"
   },
   {
-    "id": "12798c21-caf5-4212-99cf-b7f878dc65dc",
+    "id": "0eb9de1e-23e1-4b61-bf3b-ac98d899c775",
+    "raw_term": "苦い",
+    "term": "苦い",
+    "reading": "にがい",
+    "definition": "苦的",
+    "pitch_accent": 2,
+    "affix_type": "none",
+    "lesson_id": "15",
+    "pos_raw": "イ形容詞",
+    "pos": "i_adj"
+  },
+  {
+    "id": "096809d3-571b-4c88-b14b-f1a934821341",
+    "raw_term": "酸っぱい",
+    "term": "酸っぱい",
+    "reading": "すっぱい",
+    "definition": "酸的",
+    "pitch_accent": 3,
+    "affix_type": "none",
+    "lesson_id": "15",
+    "pos_raw": "イ形容詞",
+    "pos": "i_adj"
+  },
+  {
+    "id": "f236e1bb-39df-4ced-9669-132df8261344",
     "raw_term": "紹介します",
     "term": "紹介します",
     "reading": "しょうかいします",
@@ -13560,11 +13596,11 @@
     "pos": "verb"
   },
   {
-    "id": "08f9d4df-64bc-491d-a32c-b8eed8144d12",
-    "raw_term": "サテ／サテー",
-    "term": "サテ／サテー",
-    "reading": "サテ／サテー",
-    "definition": "沙嗲(由沙茶及椰油為作料的烤肉串)",
+    "id": "10f1d222-7d31-4830-8869-4eaf867882e8",
+    "raw_term": "サテ",
+    "term": "サテ",
+    "reading": "サテ",
+    "definition": "沙嗲",
     "pitch_accent": 1,
     "affix_type": "none",
     "lesson_id": "15",
@@ -13572,10 +13608,10 @@
     "pos": "noun"
   },
   {
-    "id": "5ad7f9b3-c1d4-4742-aa8e-67a7f1999976",
-    "raw_term": "ピーナッツ／ピーナツ",
-    "term": "ピーナッツ／ピーナツ",
-    "reading": "ピーナッツ／ピーナツ",
+    "id": "d3cbe99a-a855-4abb-93f4-f8f71a4770c8",
+    "raw_term": "ピーナッツ",
+    "term": "ピーナッツ",
+    "reading": "ピーナッツ",
     "definition": "花生",
     "pitch_accent": 1,
     "affix_type": "none",
@@ -13584,11 +13620,11 @@
     "pos": "noun"
   },
   {
-    "id": "e1578641-db10-4bed-8438-8afe52d00d17",
+    "id": "56ae4e47-412f-4bda-b401-e5dbb07e09d4",
     "raw_term": "ソース",
     "term": "ソース",
     "reading": "ソース",
-    "definition": "醬料",
+    "definition": "醬料；醬汁；伍斯特醬",
     "pitch_accent": 1,
     "affix_type": "none",
     "lesson_id": "15",
@@ -13596,19 +13632,34 @@
     "pos": "noun"
   },
   {
-    "id": "ddad1844-9c12-498d-b83a-a0f8ea8abb95",
-    "raw_term": "ピーナッツソース",
-    "term": "ピーナッツソース",
-    "reading": "ピーナッツソース",
-    "definition": "花生醬",
-    "pitch_accent": 1,
+    "id": "52ad8886-81cb-403d-950d-32375bb03c60",
+    "raw_term": "太鼓",
+    "term": "太鼓",
+    "reading": "たいこ",
+    "definition": "太鼓",
+    "pitch_accent": 0,
     "affix_type": "none",
     "lesson_id": "15",
     "pos_raw": "名詞",
     "pos": "noun"
   },
   {
-    "id": "3af862d5-99f0-4e7d-9619-b6f4c21bc4b5",
+    "id": "c070e881-4eae-4df9-a8f0-0931ff838b8b",
+    "raw_term": "回ります",
+    "term": "回ります",
+    "reading": "まわります",
+    "definition": "旋轉；迴轉",
+    "pitch_accent": 4,
+    "affix_type": "none",
+    "lesson_id": "15",
+    "dic_form": "回る",
+    "dic_form_reading": "まわる",
+    "dic_form_pitch_accent": 0,
+    "pos_raw": "動詞",
+    "pos": "verb"
+  },
+  {
+    "id": "b700b416-5938-4840-8c25-814a190ff8ac",
     "raw_term": "地球",
     "term": "地球",
     "reading": "ちきゅう",
@@ -13620,22 +13671,22 @@
     "pos": "noun"
   },
   {
-    "id": "30b4a90a-9a99-46dc-9cb5-c1cdc7389d2b",
-    "raw_term": "回ります",
-    "term": "回ります",
-    "reading": "まわります",
-    "definition": "轉；環行；接連去到多處",
+    "id": "3df496dd-2238-4d91-9b32-65b64a0141bc",
+    "raw_term": "歩きます",
+    "term": "歩きます",
+    "reading": "あるきます",
+    "definition": "走",
     "pitch_accent": 4,
     "affix_type": "none",
     "lesson_id": "15",
-    "dic_form": "回る",
-    "dic_form_reading": "まわる",
-    "dic_form_pitch_accent": 0,
+    "dic_form": "歩く",
+    "dic_form_reading": "あるく",
+    "dic_form_pitch_accent": 2,
     "pos_raw": "動詞",
     "pos": "verb"
   },
   {
-    "id": "a80afbf0-6be7-4b83-9478-05e84cfb6487",
+    "id": "2131ab37-7df2-4add-aa75-bf2e398ffad1",
     "raw_term": "走ります",
     "term": "走ります",
     "reading": "はしります",
@@ -13650,11 +13701,11 @@
     "pos": "verb"
   },
   {
-    "id": "24d45757-1462-4e8c-bee1-3017347187c2",
+    "id": "2e53b0b6-7be9-4944-96c0-3a9bf6f20afe",
     "raw_term": "坂",
     "term": "坂",
     "reading": "さか",
-    "definition": "斜坡；坡道",
+    "definition": "坡",
     "pitch_accent": 2,
     "affix_type": "none",
     "lesson_id": "15",
@@ -13662,11 +13713,11 @@
     "pos": "noun"
   },
   {
-    "id": "59ddc60f-399b-47f9-967d-78dc807622ec",
+    "id": "e7ddddee-83e5-4473-a9fd-95d49e101dac",
     "raw_term": "上がります",
     "term": "上がります",
     "reading": "あがります",
-    "definition": "上；上升",
+    "definition": "上(樓梯)；上升",
     "pitch_accent": 4,
     "affix_type": "none",
     "lesson_id": "15",
@@ -13677,11 +13728,38 @@
     "pos": "verb"
   },
   {
-    "id": "d5917614-4adf-41a6-8fbe-b93264f55af0",
+    "id": "0bbb0ab3-4892-45f4-99b4-b9ca12bc3e89",
+    "raw_term": "角",
+    "term": "角",
+    "reading": "かど",
+    "definition": "轉角；稜角",
+    "pitch_accent": 1,
+    "affix_type": "none",
+    "lesson_id": "15",
+    "pos_raw": "名詞",
+    "pos": "noun"
+  },
+  {
+    "id": "0fb95597-3496-409c-80f8-bae14ba65a9a",
+    "raw_term": "曲がります",
+    "term": "曲がります",
+    "reading": "まがります",
+    "definition": "轉彎；彎曲",
+    "pitch_accent": 4,
+    "affix_type": "none",
+    "lesson_id": "15",
+    "dic_form": "曲がる",
+    "dic_form_reading": "まがる",
+    "dic_form_pitch_accent": 0,
+    "pos_raw": "動詞",
+    "pos": "verb"
+  },
+  {
+    "id": "4793b194-0782-4ae5-a019-f9d0ca3c521c",
     "raw_term": "橋",
     "term": "橋",
     "reading": "はし",
-    "definition": "橋；橋樑",
+    "definition": "橋",
     "pitch_accent": 2,
     "affix_type": "none",
     "lesson_id": "15",
@@ -13689,11 +13767,11 @@
     "pos": "noun"
   },
   {
-    "id": "030e12cc-397d-4a6d-8d27-08472fbf7588",
+    "id": "1d51ae54-8f51-4824-ae02-bfc0fe35c008",
     "raw_term": "渡ります",
     "term": "渡ります",
     "reading": "わたります",
-    "definition": "渡；過；穿越",
+    "definition": "渡；越；過",
     "pitch_accent": 4,
     "affix_type": "none",
     "lesson_id": "15",
@@ -13704,23 +13782,23 @@
     "pos": "verb"
   },
   {
-    "id": "7cafb71d-251f-486f-acd4-ac609c303196",
+    "id": "cc4b9459-7ffa-4b12-8a85-abba0f769f8d",
     "raw_term": "安全",
     "term": "安全",
     "reading": "あんぜん",
-    "definition": "安全",
+    "definition": "安全的",
     "pitch_accent": 0,
     "affix_type": "none",
     "lesson_id": "15",
-    "pos_raw": "名詞",
-    "pos": "noun"
+    "pos_raw": "ナ形容詞",
+    "pos": "na_adj"
   },
   {
-    "id": "8508b6b9-7ad4-4550-b476-a7c32f536d02",
+    "id": "4281bd04-d155-4267-b9a9-d7f8d701e405",
     "raw_term": "通ります",
     "term": "通ります",
     "reading": "とおります",
-    "definition": "通過；通行；穿過",
+    "definition": "通過",
     "pitch_accent": 4,
     "affix_type": "none",
     "lesson_id": "15",
@@ -13731,11 +13809,11 @@
     "pos": "verb"
   },
   {
-    "id": "f178c693-e6ed-4053-afb1-de3f3e8e0079",
+    "id": "32182241-462b-46ca-b7e6-b0a194a8289b",
     "raw_term": "飛びます",
     "term": "飛びます",
     "reading": "とびます",
-    "definition": "飛；飛行",
+    "definition": "飛",
     "pitch_accent": 3,
     "affix_type": "none",
     "lesson_id": "15",
@@ -13746,11 +13824,35 @@
     "pos": "verb"
   },
   {
-    "id": "61ddb982-9f44-44a7-b58e-2091236e5247",
+    "id": "bdfb02a4-1df1-42c7-9286-9e8673a5be1f",
+    "raw_term": "まっすぐ",
+    "term": "まっすぐ",
+    "reading": "まっすぐ",
+    "definition": "筆直地",
+    "pitch_accent": 3,
+    "affix_type": "none",
+    "lesson_id": "15",
+    "pos_raw": "副詞",
+    "pos": "adverb"
+  },
+  {
+    "id": "8f7bd1d0-7337-4257-a48b-ada7474c9a26",
+    "raw_term": "～目",
+    "term": "目",
+    "reading": "め",
+    "definition": "第～",
+    "pitch_accent": -1,
+    "affix_type": "suffix",
+    "lesson_id": "15",
+    "pos_raw": "後綴",
+    "pos": "suffix"
+  },
+  {
+    "id": "d6b495ec-cc03-4a91-952b-de12456c66cb",
     "raw_term": "右",
     "term": "右",
     "reading": "みぎ",
-    "definition": "右；右邊",
+    "definition": "右邊",
     "pitch_accent": 0,
     "affix_type": "none",
     "lesson_id": "15",
@@ -13758,11 +13860,23 @@
     "pos": "noun"
   },
   {
-    "id": "716cf127-1fff-45e9-8203-ac3125e6e4e9",
+    "id": "abfd12ca-8bf3-438e-82fe-5e45c13f65af",
+    "raw_term": "左",
+    "term": "左",
+    "reading": "ひだり",
+    "definition": "左邊",
+    "pitch_accent": 0,
+    "affix_type": "none",
+    "lesson_id": "15",
+    "pos_raw": "名詞",
+    "pos": "noun"
+  },
+  {
+    "id": "7e33ab13-8815-4e0a-822a-4f6a913d3e81",
     "raw_term": "それで",
     "term": "それで",
     "reading": "それで",
-    "definition": "因而；因此",
+    "definition": "因此；所以",
     "pitch_accent": 0,
     "affix_type": "none",
     "lesson_id": "15",
@@ -13770,11 +13884,11 @@
     "pos": "conjunction"
   },
   {
-    "id": "a02e7ad8-09f8-4b52-8125-7304bf338ae3",
+    "id": "47bdcb9c-6c32-4218-9636-329c4bb72be5",
     "raw_term": "忘れ物",
     "term": "忘れ物",
     "reading": "わすれもの",
-    "definition": "忘了拿、忘了帶走的東西；遺失物",
+    "definition": "遺失物",
     "pitch_accent": 0,
     "affix_type": "none",
     "lesson_id": "15",
@@ -13782,7 +13896,31 @@
     "pos": "noun"
   },
   {
-    "id": "a4690974-362d-4a8b-ac6a-ca11c93433b2",
+    "id": "d6bf8023-f09d-44bd-b81d-f4f7385440f2",
+    "raw_term": "忘れ物をする",
+    "term": "忘れ物をする",
+    "reading": "わすれものをする",
+    "definition": "忘記東西",
+    "pitch_accent": -1,
+    "affix_type": "none",
+    "lesson_id": "15",
+    "pos_raw": "詞組",
+    "pos": "phrase"
+  },
+  {
+    "id": "1f54084a-cc8f-473c-b218-4ef15fe8f0a0",
+    "raw_term": "取りに帰る",
+    "term": "取りに帰る",
+    "reading": "とりにかえる",
+    "definition": "回去拿",
+    "pitch_accent": -1,
+    "affix_type": "none",
+    "lesson_id": "15",
+    "pos_raw": "詞組",
+    "pos": "phrase"
+  },
+  {
+    "id": "3fe56c6f-a062-4245-9d4c-8dc11f897f95",
     "raw_term": "風邪",
     "term": "風邪",
     "reading": "かぜ",
@@ -13794,11 +13932,11 @@
     "pos": "noun"
   },
   {
-    "id": "b3b19fd2-7d6a-4c41-ae59-ab37b813ff31",
+    "id": "afa7706a-7b0b-4438-aa37-0c94b34b5de0",
     "raw_term": "風邪を引く",
     "term": "風邪を引く",
     "reading": "かぜをひく",
-    "definition": "患(感冒)",
+    "definition": "得感冒",
     "pitch_accent": -1,
     "affix_type": "none",
     "lesson_id": "15",
@@ -13806,35 +13944,23 @@
     "pos": "phrase"
   },
   {
-    "id": "b0bf6477-46db-4e9f-9535-0a144446381c",
-    "raw_term": "～く／～にする",
-    "term": "～く／～にする",
-    "reading": "～く／～にする",
-    "definition": "弄成～",
-    "pitch_accent": -1,
-    "affix_type": "none",
-    "lesson_id": "15",
-    "pos_raw": "詞組",
-    "pos": "phrase"
-  },
-  {
-    "id": "68a0d6ca-856b-44fa-8834-ea906dcdcef8",
+    "id": "357daf4f-6dbc-4e3f-a066-7f7ebe72d288",
     "raw_term": "もう少し",
     "term": "もう少し",
     "reading": "もうすこし",
-    "definition": "再稍微～；再一會兒",
-    "pitch_accent": -1,
+    "definition": "再一點",
+    "pitch_accent": 4,
     "affix_type": "none",
     "lesson_id": "15",
-    "pos_raw": "副詞",
-    "pos": "adverb"
+    "pos_raw": "詞組",
+    "pos": "phrase"
   },
   {
-    "id": "a1051a15-0b3c-4ca2-9ad0-0abed8c0965a",
+    "id": "f2c9ccdb-f524-48c6-a814-66147f05d513",
     "raw_term": "やり方",
     "term": "やり方",
     "reading": "やりかた",
-    "definition": "做法；方法",
+    "definition": "做法",
     "pitch_accent": 0,
     "affix_type": "none",
     "lesson_id": "15",
@@ -13842,11 +13968,11 @@
     "pos": "noun"
   },
   {
-    "id": "197c4890-ead8-406f-83f7-6449b5adfb73",
+    "id": "e724a4ae-060f-4d42-b7ef-9f76891d7d17",
     "raw_term": "詳しい",
     "term": "詳しい",
     "reading": "くわしい",
-    "definition": "詳細的",
+    "definition": "詳細的；熟悉的",
     "pitch_accent": 3,
     "affix_type": "none",
     "lesson_id": "15",
@@ -13854,23 +13980,11 @@
     "pos": "i_adj"
   },
   {
-    "id": "1a39d1f0-d4a0-4640-b76f-a67f60c42068",
-    "raw_term": "丁寧",
-    "term": "丁寧",
-    "reading": "ていねい",
-    "definition": "禮貌的；細心的；周到",
-    "pitch_accent": 1,
-    "affix_type": "none",
-    "lesson_id": "15",
-    "pos_raw": "ナ形容詞",
-    "pos": "na_adj"
-  },
-  {
-    "id": "6c122d27-c587-495b-aaf3-829d2e3f873b",
+    "id": "9d2877e5-28d4-43bc-a52d-43f15399235a",
     "raw_term": "自由",
     "term": "自由",
     "reading": "じゆう",
-    "definition": "自由的；隨意",
+    "definition": "自由的",
     "pitch_accent": 2,
     "affix_type": "none",
     "lesson_id": "15",
@@ -13878,26 +13992,11 @@
     "pos": "na_adj"
   },
   {
-    "id": "fda9ad15-64dc-492d-8f50-c270bedbccac",
-    "raw_term": "載ります",
-    "term": "載ります",
-    "reading": "のります",
-    "definition": "放置；刊載",
-    "pitch_accent": 3,
-    "affix_type": "none",
-    "lesson_id": "15",
-    "dic_form": "載る",
-    "dic_form_reading": "のる",
-    "dic_form_pitch_accent": 0,
-    "pos_raw": "動詞",
-    "pos": "verb"
-  },
-  {
-    "id": "982b8334-e9ae-4d21-a9c1-71f98ebc1c16",
+    "id": "bdf4f0f1-45fc-4049-a203-7a62ca873fe3",
     "raw_term": "落とします",
     "term": "落とします",
     "reading": "おとします",
-    "definition": "使落下；丟失",
+    "definition": "弄掉；弄丟；丟下",
     "pitch_accent": 4,
     "affix_type": "none",
     "lesson_id": "15",
@@ -13908,11 +14007,11 @@
     "pos": "verb"
   },
   {
-    "id": "2608f9bb-5a52-4491-bc8d-0ecf7fab47ec",
+    "id": "61782ae7-89b4-41a7-bbb9-830c532f8919",
     "raw_term": "冷やします",
     "term": "冷やします",
     "reading": "ひやします",
-    "definition": "使冰涼",
+    "definition": "使降溫；冰",
     "pitch_accent": 4,
     "affix_type": "none",
     "lesson_id": "15",
@@ -13923,11 +14022,11 @@
     "pos": "verb"
   },
   {
-    "id": "3a9f17c5-8403-48bd-9f3e-f1677368175c",
+    "id": "aa3d4b6b-a4cc-46f8-99e9-f977da9abcae",
     "raw_term": "冷えます",
     "term": "冷えます",
     "reading": "ひえます",
-    "definition": "變冷；變涼；感覺冷",
+    "definition": "冰；冷",
     "pitch_accent": 3,
     "affix_type": "none",
     "lesson_id": "15",
@@ -13936,5 +14035,29 @@
     "dic_form_pitch_accent": 2,
     "pos_raw": "動詞",
     "pos": "verb"
+  },
+  {
+    "id": "7d5280d3-9132-4d60-9a1f-81a98afb5d29",
+    "raw_term": "機械",
+    "term": "機械",
+    "reading": "きかい",
+    "definition": "機器；機械",
+    "pitch_accent": 2,
+    "affix_type": "none",
+    "lesson_id": "15",
+    "pos_raw": "名詞",
+    "pos": "noun"
+  },
+  {
+    "id": "fb272ff2-65c4-4a0c-a9c1-a6801811ab5f",
+    "raw_term": "歩道",
+    "term": "歩道",
+    "reading": "ほどう",
+    "definition": "步道；人行道",
+    "pitch_accent": 0,
+    "affix_type": "none",
+    "lesson_id": "15",
+    "pos_raw": "名詞",
+    "pos": "noun"
   }
 ]
