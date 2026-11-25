@@ -1,4 +1,4 @@
-import React, { useEffect, useRef } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import { RefreshCw } from 'lucide-react';
 
 interface DrawingCanvasProps {
@@ -113,6 +113,51 @@ export const DrawingCanvas = ({ promptText = "Draw Here", allowMouse = false, di
     return () => { delete (window as any).__clearCanvas; };
   }, []);
 
+  // iPadOS Safari runs its own gesture recognizers (double-tap, text selection,
+  // magnifier) on raw touches, and `touch-action: none` doesn't stop all of them
+  // for the Pencil. A light contact right after a previous stroke can be claimed
+  // as e.g. the second tap of a double-tap, and then no pointerdown ever reaches
+  // the canvas — the whole stroke vanishes. Cancelling the native touch events
+  // (non-passive, so preventDefault is honored) keeps them out of Safari's hands;
+  // pointer events are still delivered.
+  useEffect(() => {
+    const canvas = canvasRef.current;
+    if (!canvas) return;
+    const block = (e: TouchEvent) => { if (e.cancelable) e.preventDefault(); };
+    const opts = { passive: false } as const;
+    for (const t of ['touchstart', 'touchmove', 'touchend'] as const) canvas.addEventListener(t, block, opts);
+    return () => {
+      for (const t of ['touchstart', 'touchmove', 'touchend'] as const) canvas.removeEventListener(t, block);
+    };
+  }, []);
+
+  // Diagnostics: open the app with ?penlog to overlay the raw event stream on
+  // the canvas, to see what (if anything) arrives for a stroke that vanishes.
+  const [log, setLog] = useState<string[]>([]);
+  const [penlog] = useState(() => new URLSearchParams(window.location.search).has('penlog'));
+  useEffect(() => {
+    const canvas = canvasRef.current;
+    if (!penlog || !canvas) return;
+    const t0 = performance.now();
+    const add = (s: string) => setLog(l => [...l.slice(-11), `${Math.round(performance.now() - t0)} ${s}`]);
+    const onPointer = (e: PointerEvent) => {
+      if (e.type === 'pointermove' && e.buttons === 0) return; // skip hover noise
+      add(`${e.type.replace('pointer', 'p:')} ${e.pointerType} #${e.pointerId} b${e.buttons} ${e.pressure.toFixed(2)}`);
+    };
+    const onTouch = (e: TouchEvent) => {
+      if (e.type === 'touchmove') return;
+      const t = e.changedTouches[0] as Touch & { touchType?: string };
+      add(`${e.type.replace('touch', 't:')} ${t?.touchType ?? '?'} ${(t?.force ?? 0).toFixed(2)}`);
+    };
+    const types = ['pointerdown', 'pointermove', 'pointerup', 'pointercancel', 'lostpointercapture'] as const;
+    for (const t of types) canvas.addEventListener(t, onPointer);
+    for (const t of ['touchstart', 'touchend', 'touchcancel'] as const) canvas.addEventListener(t, onTouch);
+    return () => {
+      for (const t of types) canvas.removeEventListener(t, onPointer);
+      for (const t of ['touchstart', 'touchend', 'touchcancel'] as const) canvas.removeEventListener(t, onTouch);
+    };
+  }, [penlog]);
+
   return (
     <div className={`relative w-[80%] mx-auto aspect-[4/3.75] max-h-[41vh] bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm select-none ${disabled ? 'pointer-events-none' : ''}`}>
       <div className="absolute top-4 left-4 text-xs font-medium text-slate-300 uppercase tracking-widest pointer-events-none">
@@ -126,8 +171,13 @@ export const DrawingCanvas = ({ promptText = "Draw Here", allowMouse = false, di
         onPointerUp={stopDrawing}
         onPointerCancel={stopDrawing}
         className="w-full h-full cursor-crosshair touch-none"
-        style={{ touchAction: 'none' }} 
+        style={{ touchAction: 'none', WebkitUserSelect: 'none', WebkitTouchCallout: 'none' }}
       />
+      {penlog && (
+        <pre className="absolute bottom-2 left-2 text-[10px] leading-tight text-slate-400 pointer-events-none">
+          {log.join('\n')}
+        </pre>
+      )}
       <button 
         onPointerDown={(e) => {
           if (e.pointerType === 'pen' || allowMouse) clearCanvas();
