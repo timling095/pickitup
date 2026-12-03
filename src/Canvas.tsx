@@ -139,15 +139,26 @@ export const DrawingCanvas = ({ promptText = "Draw Here", allowMouse = false, di
     const canvas = canvasRef.current;
     if (!penlog || !canvas) return;
     const t0 = performance.now();
-    const add = (s: string) => setLog(l => [...l.slice(-11), `${Math.round(performance.now() - t0)} ${s}`]);
+    // Repeated moves of the same pointer collapse into one line with a count, so
+    // a whole stroke (and what led up to it) fits on screen.
+    const add = (key: string, s: string) => setLog(l => {
+      const last = l[l.length - 1];
+      if (last?.startsWith(key + '|')) {
+        const n = Number(last.match(/ x(\d+)$/)?.[1] ?? 1) + 1;
+        return [...l.slice(0, -1), `${key}|${s} x${n}`];
+      }
+      return [...l.slice(-39), `${key}|${Math.round(performance.now() - t0)} ${s}`];
+    });
     const onPointer = (e: PointerEvent) => {
-      if (e.type === 'pointermove' && e.buttons === 0) return; // skip hover noise
-      add(`${e.type.replace('pointer', 'p:')} ${e.pointerType} #${e.pointerId} b${e.buttons} ${e.pressure.toFixed(2)}`);
+      const kind = e.type === 'pointermove' ? (e.buttons ? 'move' : 'hover') : e.type.replace('pointer', '');
+      const line = `p:${kind} ${e.pointerType} #${e.pointerId % 1000} b${e.buttons} ${e.pressure.toFixed(2)}`;
+      add(e.type === 'pointermove' ? `${kind}${e.pointerId}` : `${Math.random()}`, line);
     };
     const onTouch = (e: TouchEvent) => {
       if (e.type === 'touchmove') return;
-      const t = e.changedTouches[0] as Touch & { touchType?: string };
-      add(`${e.type.replace('touch', 't:')} ${t?.touchType ?? '?'} ${(t?.force ?? 0).toFixed(2)}`);
+      for (const t of Array.from(e.changedTouches) as (Touch & { touchType?: string })[]) {
+        add(`${Math.random()}`, `${e.type.replace('touch', 't:')} ${t.touchType ?? '?'} #${t.identifier % 1000} ${t.force.toFixed(2)} (${e.touches.length} down)`);
+      }
     };
     const types = ['pointerdown', 'pointermove', 'pointerup', 'pointercancel', 'lostpointercapture'] as const;
     for (const t of types) canvas.addEventListener(t, onPointer);
@@ -175,7 +186,7 @@ export const DrawingCanvas = ({ promptText = "Draw Here", allowMouse = false, di
       />
       {penlog && (
         <pre className="absolute bottom-2 left-2 text-[10px] leading-tight text-slate-400 pointer-events-none">
-          {log.join('\n')}
+          {log.map(l => l.slice(l.indexOf('|') + 1)).join('\n')}
         </pre>
       )}
       <button 
