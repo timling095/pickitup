@@ -182,7 +182,7 @@ export function Settings({
         onClick={onClose}
       />
       <div
-        className={`fixed inset-x-0 bottom-0 z-50 bg-white rounded-t-3xl shadow-2xl flex flex-col max-h-[calc(100dvh-16px)] ${
+        className={`fixed inset-x-0 bottom-0 z-50 bg-white rounded-t-3xl shadow-2xl flex flex-col max-h-[calc(100dvh-16px-env(safe-area-inset-top))] ${
           isDraggingSheet ? '' : 'transition-transform duration-250 ease-out'
         } ${open ? '' : 'translate-y-full'}`}
         style={{ transform: open && dragY > 0 ? `translateY(${dragY}px)` : undefined }}
@@ -202,7 +202,7 @@ export function Settings({
             fine as a plain stack, and a rule between each just added visual weight
             three settings don't need. `gap-4` (not per-section margin) is what spaces
             them. */}
-        <div className="px-5 pb-10 overflow-y-auto overscroll-contain flex flex-col gap-4">
+        <div className="px-5 pb-[calc(2.5rem+env(safe-area-inset-bottom))] overflow-y-auto overscroll-contain flex flex-col gap-4">
           <div>
             <SectionLabel>Verb Form</SectionLabel>
             <div className="flex flex-wrap gap-2">

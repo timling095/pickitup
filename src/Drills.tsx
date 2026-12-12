@@ -216,6 +216,11 @@ export const RecognitionDrill = ({
   const isOptionJapanese = mode === 'meaning-reading-rec';
 
   const prompt = mode === 'reading-meaning' ? vocab.reading : vocab.definition;
+  // Phone sizes step down for long prompts so a greeting like どうぞよろしくおねがいします
+  // wraps into two tidy lines instead of four ragged ones; iPad keeps its sizes.
+  const promptSizeClass = isPromptJapanese
+    ? (prompt.length > 8 ? 'text-3xl md:text-5xl' : 'text-4xl md:text-5xl')
+    : (prompt.length > 8 ? 'text-2xl md:text-5xl' : 'text-3xl md:text-5xl');
 
   const getOptionText = (v: Vocabulary) => {
     if (mode === 'meaning-reading-rec') return v.reading;
@@ -228,9 +233,13 @@ export const RecognitionDrill = ({
   };
 
   return (
-    <div className="flex flex-col items-center w-full max-w-none">
-      <div className={`text-5xl font-light text-slate-800 mb-12 tracking-wide text-center flex flex-col items-center gap-4 ${!isPromptJapanese && 'text-3xl'}`}>
-        <div className="relative inline-flex items-center justify-center">
+    // Phone: a full-height column — the prompt takes the free space up top and the
+    // options / pitch / Next sit at the bottom in thumb reach, with Next always in the
+    // same spot so tapping through a session never needs aiming. iPad (md+) keeps the
+    // original vertically-centered block.
+    <div className="flex flex-col items-center w-full max-w-none h-full md:h-auto">
+      <div className={`flex-1 md:flex-none min-h-0 w-full font-light text-slate-800 md:mb-12 tracking-wide text-center flex flex-col items-center justify-center gap-3 md:gap-4 text-balance ${promptSizeClass}`}>
+        <div className="relative inline-flex items-center justify-center max-w-full">
           {isPromptJapanese ? (
             isEvaluated ? (
               <AnnotatedReading reading={vocab.reading} pitch={vocab.pitch_accent} affixType={vocab.affix_type} />
@@ -240,15 +249,27 @@ export const RecognitionDrill = ({
           ) : (
             <span style={{ fontFamily: '"Noto Serif TC", serif' }}>{prompt}</span>
           )}
+          {/* iPad: the revealed term floats to the prompt's right. */}
           {isEvaluated && (
-            <div className="absolute left-full ml-6 text-2xl text-slate-400 whitespace-nowrap animate-fade-in flex items-center h-full pt-1">
+            <div className="hidden md:flex absolute left-full ml-6 text-2xl text-slate-400 whitespace-nowrap animate-fade-in items-center h-full pt-1">
               <AffixWrapper term={vocab.term} affixType={vocab.affix_type} mode="inline" />
             </div>
           )}
         </div>
+        {/* Phone: no room beside the prompt (it used to run off-screen), so the term
+            shows underneath instead — its line is always reserved, so revealing it
+            doesn't shift anything. */}
+        <div className="md:hidden text-3xl leading-tight text-slate-400 min-h-[1.25em]">
+          {/* Skipped when it would just repeat the prompt (kana-only terms). */}
+          {isEvaluated && !(isPromptJapanese && vocab.term === vocab.reading) && (
+            <span className="animate-fade-in inline-block">
+              <AffixWrapper term={vocab.term} affixType={vocab.affix_type} mode="inline" />
+            </span>
+          )}
+        </div>
       </div>
 
-      <div className="grid grid-cols-2 gap-3 w-full transition-opacity">
+      <div className="grid grid-cols-2 gap-2.5 md:gap-3 w-full transition-opacity flex-shrink-0">
         {options.map((opt, i) => {
           const isSelected = selectedId === opt.id;
           const isCorrectOpt = opt.id === vocab.id;
@@ -272,7 +293,7 @@ export const RecognitionDrill = ({
               variant={variant}
               autoHeight
               fullWidth
-              className={`px-4 ${isEvaluated ? `pointer-events-none ${!isCorrectOpt && !isSelected ? 'opacity-50' : ''}` : ''}`}
+              className={`px-3 md:px-4 max-md:text-base! max-md:min-h-13! ${isEvaluated ? `pointer-events-none ${!isCorrectOpt && !isSelected ? 'opacity-50' : ''}` : ''}`}
             >
               {isOptionJapanese ? (
                 isEvaluated ? (
@@ -288,14 +309,14 @@ export const RecognitionDrill = ({
         })}
       </div>
 
-      <div className="w-full mt-8">
+      <div className="w-full mt-5 md:mt-8 flex-shrink-0">
         <div className={`transition-all ${vocab.pitch_accent === -1 ? 'opacity-50 pointer-events-none' : ''}`}>
-          <p className="text-sm text-slate-400 mb-3 text-center uppercase tracking-widest font-medium">
+          <p className="text-xs md:text-sm text-slate-400 mb-2 md:mb-3 text-center uppercase tracking-widest font-medium">
             {vocab.pitch_accent === -1 ? 'Pitch Accent N/A' : 'Select Pitch Accent'}
           </p>
           <div className="flex justify-center flex-wrap gap-2">
             {Array.from({length: getMorae(vocab.reading).length + 1}, (_, i) => i).map(num => {
-              let btnClass = "w-10 h-10 rounded-full flex items-center justify-center text-sm font-medium transition-all cursor-pointer active:scale-95 disabled:cursor-not-allowed ";
+              let btnClass = "w-11 h-11 md:w-10 md:h-10 rounded-full flex items-center justify-center text-sm font-medium transition-all cursor-pointer active:scale-95 disabled:cursor-not-allowed ";
               if (!isEvaluated) {
                 if (selectedPitch === num) {
                   btnClass += "bg-slate-800 text-white shadow-sm scale-110";
@@ -328,7 +349,7 @@ export const RecognitionDrill = ({
         </div>
       </div>
 
-      <div className={`w-full mt-8 text-center transition-all duration-300 ${isEvaluated ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-2 pointer-events-none'}`}>
+      <div className={`w-full mt-5 md:mt-8 flex-shrink-0 text-center transition-all duration-300 ${isEvaluated ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-2 pointer-events-none'}`}>
         <Button
           onClick={() => {
             if (canProceed) onComplete(selectedId === vocab.id);
@@ -565,6 +586,8 @@ export const DrillEngine = ({
   const [queue, setQueue] = useState<{vocab: Vocabulary, mode: 'reading-meaning' | 'meaning-reading-rec'}[]>([]);
   const [currentIndex, setCurrentIndex] = useState(0);
   const [isFinished, setIsFinished] = useState(false);
+  // Per-question outcomes, for the end-of-session summary.
+  const [results, setResults] = useState<{ vocab: Vocabulary, correct: boolean }[]>([]);
 
   useEffect(() => {
     // Single weighted pass: each term appears at most once.
@@ -595,6 +618,7 @@ export const DrillEngine = ({
   const handleComplete = (correct: boolean) => {
     const currentItem = queue[currentIndex];
     onUpdateStats(currentItem.vocab.id, correct);
+    setResults(prev => [...prev, { vocab: currentItem.vocab, correct }]);
     
     if (currentIndex < queue.length - 1) {
       setCurrentIndex(prev => prev + 1);
@@ -606,16 +630,39 @@ export const DrillEngine = ({
   if (queue.length === 0) return null;
 
   if (isFinished) {
+    // Score plus the terms that were missed — the misses are the whole point of a
+    // recognition pass, so they're listed (term, reading, meaning) for a last look
+    // before leaving, instead of a generic "complete" screen.
+    const correctCount = results.filter(r => r.correct).length;
+    const missed = results.filter(r => !r.correct);
     return (
-      <div className="flex flex-col items-center justify-center h-full text-center animate-fade-in">
-        <div className="w-20 h-20 bg-green-100 text-green-600 rounded-full flex items-center justify-center mb-6">
-          <Check size={40} />
+      <div className="flex flex-col items-center h-full w-full max-w-md mx-auto animate-fade-in min-h-0">
+        <div className="flex-1 min-h-0 w-full overflow-y-auto overscroll-contain flex flex-col items-center text-center pt-6 md:pt-12">
+          {missed.length === 0 && (
+            <div className="w-16 h-16 md:w-20 md:h-20 bg-green-100 text-green-600 rounded-full flex items-center justify-center mb-5 flex-shrink-0">
+              <Check size={36} />
+            </div>
+          )}
+          <h2 className="text-3xl font-light text-slate-800 mb-1 tabular-nums">{correctCount} / {results.length}</h2>
+          <p className="text-slate-500 mb-6">{missed.length === 0 ? 'Perfect round.' : `Missed ${missed.length}`}</p>
+          {missed.length > 0 && (
+            <div className="w-full bg-white rounded-2xl border border-slate-100 shadow-sm divide-y divide-slate-100 text-left mb-6">
+              {missed.map(({ vocab }, i) => (
+                <div key={`${vocab.id}-${i}`} className="flex items-center gap-4 px-4 py-3">
+                  <div className="min-w-0 flex-1 text-2xl text-slate-800">
+                    <AnnotatedTerm term={vocab.term} reading={vocab.reading} pitch={vocab.pitch_accent} affixType={vocab.affix_type} />
+                  </div>
+                  <div className="min-w-0 flex-1 text-base text-slate-700 break-words" style={{ fontFamily: '"Noto Serif TC", serif' }}>
+                    {vocab.definition}
+                  </div>
+                </div>
+              ))}
+            </div>
+          )}
         </div>
-        <h2 className="text-3xl font-light text-slate-800 mb-2">Drill Complete</h2>
-        <p className="text-slate-500 mb-8">You've mastered this set.</p>
-        <button onClick={onExit} className="px-8 py-3 bg-slate-800 text-white rounded-full font-medium hover:bg-slate-700 transition cursor-pointer active:scale-95">
-          Return to Menu
-        </button>
+        <div className="w-full pt-3 flex-shrink-0">
+          <Button onClick={onExit} fullWidth>Return to Menu</Button>
+        </div>
       </div>
     );
   }
@@ -624,16 +671,16 @@ export const DrillEngine = ({
 
   return (
     <div className="w-full h-full flex flex-col">
-      <div className="flex items-center justify-between mb-12 select-none">
+      <div className="flex items-center justify-between gap-3 mb-2 md:mb-12 select-none flex-shrink-0">
         <TextButton onClick={onExit} align="start"><X size={16} strokeWidth={2} />Exit Drill</TextButton>
-        <div className="flex gap-1">
+        <div className="flex gap-1 min-w-0">
           {queue.map((_, i) => (
             <div key={i} className={`h-1.5 rounded-full transition-all ${i < currentIndex ? 'bg-slate-800 w-4' : i === currentIndex ? 'bg-slate-400 w-4' : 'bg-slate-200 w-2'}`} />
           ))}
         </div>
       </div>
 
-      <div className="flex-1 flex items-center justify-center">
+      <div className="flex-1 min-h-0 flex flex-col md:items-center md:justify-center">
         <RecognitionDrill
           key={`${currentItem.vocab.id}-${currentIndex}`}
           vocab={currentItem.vocab}

@@ -100,10 +100,10 @@ export const TermsList = ({
     : 'No terms available in the selected lessons.';
 
   return (
-    <main className="h-[100dvh] overflow-y-auto overscroll-y-contain bg-slate-50 p-6 md:p-12 font-sans text-slate-900 flex justify-center items-start">
+    <main className="h-full overflow-y-auto overscroll-y-contain bg-slate-50 p-4 sm:p-6 md:p-12 font-sans text-slate-900 flex justify-center items-start">
       <div className="w-full max-w-4xl flex flex-col min-h-full">
-        <div className="mb-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-          <TextButton onClick={onBack} align="start">
+        <div className="mb-6 md:mb-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <TextButton onClick={onBack} align="start" className="self-start sm:self-auto">
             <ChevronLeft size={18} strokeWidth={2} /> Back to Menu
           </TextButton>
 

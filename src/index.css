@@ -34,8 +34,19 @@ html, body {
   overflow: hidden;
   overscroll-behavior: none;
 }
+/* Safe areas: the home-screen web app uses a `black-translucent` status bar with
+   `viewport-fit=cover`, so the page runs under the status bar / Dynamic Island and
+   the home indicator. #root insets itself by exactly those areas (0 everywhere
+   else, e.g. in a plain Safari tab), and body's own fill shows through behind
+   them so the strips match the app's background. Screens size themselves with
+   h-full (not 100dvh) so they fit inside the inset box. */
+body {
+  background-color: #f8fafc; /* slate-50, same as every screen's own bg */
+}
 #root {
   height: 100%;
+  box-sizing: border-box;
+  padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
 }
 
 @font-face {

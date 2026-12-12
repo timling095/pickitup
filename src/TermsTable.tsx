@@ -30,11 +30,11 @@ export function TermsTable({
   const gutter = card ? 'px-4' : 'px-5';
   return (
     <div className={card ? 'bg-white rounded-2xl border border-slate-100 shadow-sm overflow-hidden' : ''}>
-      <div className={`grid grid-cols-[1fr_1fr_6rem] md:grid-cols-[1fr_1fr_1fr_6rem] gap-4 ${gutter} py-2 text-[10px] font-bold uppercase tracking-wider text-slate-400 border-b border-slate-100`}>
+      <div className={`grid grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)] md:grid-cols-[1fr_1fr_1fr_6rem] gap-4 ${gutter} py-2 text-[10px] font-bold uppercase tracking-wider text-slate-400 border-b border-slate-100`}>
         <div>Term</div>
         <div>Meaning</div>
         <div className="hidden md:block">ます形</div>
-        <div className="text-right">Form</div>
+        <div className="hidden md:block text-right">Form</div>
       </div>
       <div className="divide-y divide-slate-100">
         {vocab.map((v, i) => {
@@ -56,7 +56,7 @@ export function TermsTable({
             <div
               key={`${v.id}-${i}`}
               onClick={() => onToggleMark(v.id)}
-              className={`grid grid-cols-[1fr_1fr_6rem] md:grid-cols-[1fr_1fr_1fr_6rem] items-center gap-4 ${gutter} py-3 transition-colors cursor-pointer ${isMarked ? 'bg-md-accent-light' : 'hover:bg-md-accent-light/50'}`}
+              className={`grid grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)] md:grid-cols-[1fr_1fr_1fr_6rem] items-center gap-4 ${gutter} py-3 transition-colors cursor-pointer ${isMarked ? 'bg-md-accent-light' : 'hover:bg-md-accent-light/50'}`}
             >
               {/* Production form (furigana + pitch-accent overline) via AnnotatedTerm
                   replaces the old plain Term + separate Reading columns — the ruby
@@ -76,15 +76,21 @@ export function TermsTable({
               {/* text-base: matches Term's actual *rendered* glyph size — AnnotatedTerm
                   scales its content down to 0.7em internally (0.7 × text-2xl ≈ 17px),
                   so the container class alone (text-2xl) isn't what to match against. */}
-              <div className="text-base text-slate-800 truncate" style={{ fontFamily: '"Noto Serif TC", serif' }} title={v.definition}>
-                {v.definition}
+              {/* Phone: two columns only — the meaning gets the room the Form column
+                  used to eat and wraps instead of truncating (a cut-off definition is
+                  useless for study), with the part of speech tucked under it. */}
+              <div className="min-w-0">
+                <div className="text-base text-slate-800 break-words md:truncate" style={{ fontFamily: '"Noto Serif TC", serif' }} title={v.definition}>
+                  {v.definition}
+                </div>
+                <div className="md:hidden mt-0.5 text-xs text-slate-400">{posLabel(v)}</div>
               </div>
               <div className="hidden md:block min-w-0 text-2xl text-slate-800">
                 {dicForm && (
                   <AnnotatedTerm term={v.term} reading={v.reading} pitch={v.pitch_accent} affixType={v.affix_type} />
                 )}
               </div>
-              <div className="text-xs text-slate-400 text-right truncate" title={posLabel(v)}>
+              <div className="hidden md:block text-xs text-slate-400 text-right truncate" title={posLabel(v)}>
                 {posLabel(v)}
               </div>
             </div>

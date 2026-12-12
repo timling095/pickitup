@@ -173,7 +173,7 @@ export default function App() {
   if (appState === 'drill') {
     if (activeMode === 'production') {
       return (
-        <main className="h-[100dvh] overflow-hidden bg-slate-50 p-4 md:p-8 font-sans text-slate-900 flex flex-col w-full max-w-full">
+        <main className="h-full overflow-hidden bg-slate-50 p-4 md:p-8 font-sans text-slate-900 flex flex-col w-full max-w-full">
           <FlashcardEngine
             vocabList={displayVocab}
             minWorking={fcMinWorking}
@@ -203,7 +203,7 @@ export default function App() {
     }
 
     return (
-      <main className="h-[100dvh] overflow-hidden bg-slate-50 p-4 md:p-8 font-sans text-slate-900 flex flex-col w-full max-w-full">
+      <main className="h-full overflow-hidden bg-slate-50 p-4 md:p-8 font-sans text-slate-900 flex flex-col w-full max-w-full">
         <DrillEngine
           vocabList={displayVocab}
           strictPitch={strictPitch}
@@ -227,7 +227,7 @@ export default function App() {
   }
 
   return (
-    <main className="h-[100dvh] overflow-y-auto overscroll-y-contain bg-slate-50 p-6 md:p-12 font-sans text-slate-900 flex justify-center items-start">
+    <main className="h-full overflow-y-auto overscroll-y-contain bg-slate-50 p-6 md:p-12 font-sans text-slate-900 flex justify-center items-start">
       <div className="w-full max-w-2xl flex flex-col min-h-full">
 
         <div className="mb-6 flex items-center justify-between gap-3">

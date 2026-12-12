@@ -129,7 +129,7 @@ export function SearchSheet({
           isDraggingSheet ? '' : 'transition-transform duration-250 ease-out'
         } ${open ? '' : 'translate-y-full'}`}
         style={{
-          height: 'calc(100dvh - 16px)',
+          height: 'calc(100dvh - 16px - env(safe-area-inset-top))',
           transform: open && dragY > 0 ? `translateY(${dragY}px)` : undefined
         }}
       >
@@ -182,7 +182,7 @@ export function SearchSheet({
           ))}
         </div>
 
-        <div className="flex-1 min-h-0 overflow-y-auto overscroll-contain pt-4 pb-8">
+        <div className="flex-1 min-h-0 overflow-y-auto overscroll-contain pt-4 pb-[calc(2rem+env(safe-area-inset-bottom))]">
           <TermsTable
             vocab={results}
             showDicForm
