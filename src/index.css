@@ -77,13 +77,15 @@ body {
    the home indicator. Each screen still fills the whole display (so it scrolls
    right to the edges and the footer sits at the real bottom) but pads its content
    clear of those areas: its normal padding (--pad, set per screen and breakpoint),
-   or the inset plus a little air, whichever is larger. Insets are 0 in a plain
+   or the inset plus a little air, whichever is larger. The top gets a full 1.5rem
+   below the status bar: iOS 26 blurs content just under it (its scroll-edge
+   effect), and with less clearance the title / Exit Drill sit inside that blur. Insets are 0 in a plain
    Safari tab, and on iPad the normal padding already wins, so both look as before. */
 /* (--pad is only ever set by the screens' Tailwind classes — declaring a default
    here would win over them, since unlayered CSS beats Tailwind's utility layer.) */
 .screen-pad {
   padding:
-    max(var(--pad, 1.5rem), calc(env(safe-area-inset-top) + 0.75rem))
+    max(var(--pad, 1.5rem), calc(env(safe-area-inset-top) + 1.5rem))
     max(var(--pad, 1.5rem), env(safe-area-inset-right))
     max(var(--pad, 1.5rem), calc(env(safe-area-inset-bottom) + 0.25rem))
     max(var(--pad, 1.5rem), env(safe-area-inset-left));
