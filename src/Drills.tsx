@@ -326,9 +326,9 @@ export const RecognitionDrill = ({
               } else {
                 if (num === selectedPitch) {
                   if (num === vocab.pitch_accent) {
-                    btnClass += "bg-green-50 text-green-700 shadow-sm scale-110";
+                    btnClass += "bg-green-50 text-green-700 dark:bg-green-500/15 dark:text-green-400 shadow-sm scale-110";
                   } else {
-                    btnClass += "bg-red-50 text-red-700 scale-110";
+                    btnClass += "bg-red-50 text-red-700 dark:bg-red-500/15 dark:text-red-400 scale-110";
                   }
                 } else {
                   btnClass += "bg-slate-50 text-slate-300";
@@ -639,7 +639,7 @@ export const DrillEngine = ({
       <div className="flex flex-col items-center h-full w-full max-w-md mx-auto animate-fade-in min-h-0">
         <div className="flex-1 min-h-0 w-full overflow-y-auto overscroll-contain flex flex-col items-center text-center pt-6 md:pt-12">
           {missed.length === 0 && (
-            <div className="w-16 h-16 md:w-20 md:h-20 bg-green-100 text-green-600 rounded-full flex items-center justify-center mb-5 flex-shrink-0">
+            <div className="w-16 h-16 md:w-20 md:h-20 bg-green-100 text-green-600 dark:bg-green-500/15 dark:text-green-400 rounded-full flex items-center justify-center mb-5 flex-shrink-0">
               <Check size={36} />
             </div>
           )}
@@ -672,11 +672,18 @@ export const DrillEngine = ({
   return (
     <div className="w-full h-full flex flex-col">
       <div className="flex items-center justify-between gap-3 mb-2 md:mb-12 select-none flex-shrink-0">
-        <TextButton onClick={onExit} align="start"><X size={16} strokeWidth={2} />Exit Drill</TextButton>
-        <div className="flex gap-1 min-w-0">
-          {queue.map((_, i) => (
-            <div key={i} className={`h-1.5 rounded-full transition-all ${i < currentIndex ? 'bg-slate-800 w-4' : i === currentIndex ? 'bg-slate-400 w-4' : 'bg-slate-200 w-2'}`} />
-          ))}
+        <TextButton onClick={onExit} align="start" className="whitespace-nowrap flex-shrink-0"><X size={16} strokeWidth={2} />Exit Drill</TextButton>
+        {/* Minimal progress: one thin, fixed-width track that fills as questions are
+            answered — no per-question segments, and its size never changes, so it
+            can't crowd "Exit Drill" at any point in a session. */}
+        <div
+          className="w-24 md:w-32 h-1 rounded-full bg-slate-200 overflow-hidden flex-shrink-0"
+          role="progressbar"
+          aria-valuemin={0}
+          aria-valuemax={queue.length}
+          aria-valuenow={currentIndex}
+        >
+          <div className="h-full rounded-full bg-slate-800 transition-[width] duration-300 ease-out" style={{ width: `${(currentIndex / queue.length) * 100}%` }} />
         </div>
       </div>
 
@@ -817,7 +824,7 @@ export const FlashcardEngine = ({
   if (isFinished) {
     return (
       <div className="flex flex-col items-center justify-center h-full text-center animate-fade-in">
-        <div className="w-20 h-20 bg-green-100 text-green-600 rounded-full flex items-center justify-center mb-6">
+        <div className="w-20 h-20 bg-green-100 text-green-600 dark:bg-green-500/15 dark:text-green-400 rounded-full flex items-center justify-center mb-6">
           <Check size={40} />
         </div>
         <h2 className="text-3xl font-light text-slate-800 mb-2">Session Complete</h2>

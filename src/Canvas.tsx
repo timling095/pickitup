@@ -61,8 +61,11 @@ export const DrawingCanvas = ({ promptText = "Draw Here", allowMouse = false, di
 
     ctx.lineCap = 'round';
     ctx.lineJoin = 'round';
-    ctx.strokeStyle = '#1e293b';
-    ctx.fillStyle = '#1e293b';
+    // Ink = the theme's main text color (slate-800), so strokes stay visible in
+    // dark mode, where that variable flips to a light value.
+    const ink = getComputedStyle(canvas).getPropertyValue('--color-slate-800').trim() || '#1e293b';
+    ctx.strokeStyle = ink;
+    ctx.fillStyle = ink;
     // Draw a dot immediately so a contact with no movement (a tap, a dakuten
     // dot, a skimming touch) still leaves a mark.
     ctx.beginPath();

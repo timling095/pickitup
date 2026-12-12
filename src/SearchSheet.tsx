@@ -113,7 +113,7 @@ export function SearchSheet({
     <>
       {/* Scrim */}
       <div
-        className={`fixed inset-0 bg-slate-900/40 z-40 transition-opacity duration-200 ${
+        className={`fixed inset-0 bg-slate-900/40 dark:bg-black/60 z-40 transition-opacity duration-200 ${
           open ? 'opacity-100' : 'opacity-0 pointer-events-none'
         }`}
         onClick={onClose}

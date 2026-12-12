@@ -21,8 +21,10 @@ type ButtonVariant = 'primary' | 'outline' | 'correct' | 'incorrect';
 const VARIANT_CLASSES: Record<ButtonVariant, string> = {
   primary: 'bg-slate-800 text-white',
   outline: 'bg-white border border-slate-200 text-slate-700',
-  correct: 'bg-green-600 text-white',
-  incorrect: 'bg-red-600 text-white',
+  // Literal #fff, not text-white: `white` is remapped to the dark surface color in
+  // dark mode (see index.css), and these labels must stay white on green/red.
+  correct: 'bg-green-600 text-[#fff]',
+  incorrect: 'bg-red-600 text-[#fff]',
 };
 
 const VARIANT_HOVER_CLASSES: Record<ButtonVariant, string> = {

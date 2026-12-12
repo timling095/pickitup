@@ -34,19 +34,59 @@ html, body {
   overflow: hidden;
   overscroll-behavior: none;
 }
-/* Safe areas: the home-screen web app uses a `black-translucent` status bar with
-   `viewport-fit=cover`, so the page runs under the status bar / Dynamic Island and
-   the home indicator. #root insets itself by exactly those areas (0 everywhere
-   else, e.g. in a plain Safari tab), and body's own fill shows through behind
-   them so the strips match the app's background. Screens size themselves with
-   h-full (not 100dvh) so they fit inside the inset box. */
+/* Adaptive dark mode — follows the system setting. Rather than a dark: variant on
+   every element, the slate scale (which carries nearly all of the app's color) is
+   flipped and `white` (the card/sheet surface) becomes a dark surface. Every
+   utility reads these variables, so roles carry over intact: page bg (slate-50) is
+   the darkest layer, cards (white) sit one step lighter, body text (slate-800)
+   turns light, and the black primary buttons (bg-slate-800 + text-white) become
+   light buttons with dark labels — the usual dark-mode treatment for a filled
+   primary action. The few colors that must NOT flip use `dark:` variants or a
+   literal value at their call site (answer feedback, green/red tints, scrims).
+   Unlayered, so it overrides Tailwind's own :root theme layer. */
+:root {
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-white: #161c27;
+    --color-slate-50: #0c1018;
+    --color-slate-100: #1f2733;
+    --color-slate-200: #2b3442;
+    --color-slate-300: #3d4757;
+    --color-slate-400: #7d899b;
+    --color-slate-500: #98a3b4;
+    --color-slate-600: #b3bdca;
+    --color-slate-700: #cfd7e2;
+    --color-slate-800: #e5eaf1;
+    --color-slate-900: #f3f6f9;
+    --color-md-accent-light: #3b1a28;
+    --color-md-accent: #f06292;
+  }
+}
+
 body {
-  background-color: #f8fafc; /* slate-50, same as every screen's own bg */
+  background-color: var(--color-slate-50); /* same as every screen's own bg */
 }
 #root {
   height: 100%;
-  box-sizing: border-box;
-  padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+}
+
+/* Safe areas: the home-screen web app uses a `black-translucent` status bar with
+   `viewport-fit=cover`, so the page runs under the status bar / Dynamic Island and
+   the home indicator. Each screen still fills the whole display (so it scrolls
+   right to the edges and the footer sits at the real bottom) but pads its content
+   clear of those areas: its normal padding (--pad, set per screen and breakpoint),
+   or the inset plus a little air, whichever is larger. Insets are 0 in a plain
+   Safari tab, and on iPad the normal padding already wins, so both look as before. */
+/* (--pad is only ever set by the screens' Tailwind classes — declaring a default
+   here would win over them, since unlayered CSS beats Tailwind's utility layer.) */
+.screen-pad {
+  padding:
+    max(var(--pad, 1.5rem), calc(env(safe-area-inset-top) + 0.75rem))
+    max(var(--pad, 1.5rem), env(safe-area-inset-right))
+    max(var(--pad, 1.5rem), calc(env(safe-area-inset-bottom) + 0.25rem))
+    max(var(--pad, 1.5rem), env(safe-area-inset-left));
 }
 
 @font-face {
@@ -74,9 +114,9 @@ body {
   background: transparent; 
 }
 ::-webkit-scrollbar-thumb {
-  background-color: #cbd5e1; /* Tailwind slate-300 */
+  background-color: var(--color-slate-300);
   border-radius: 20px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background-color: #94a3b8; /* Tailwind slate-400 */
+  background-color: var(--color-slate-400);
 }
