@@ -32,6 +32,18 @@ export interface Vocabulary {
 
 export const DICTIONARY = vocabData as Vocabulary[];
 
+// Regular lessons have numeric ids ("1", "2", …). Supplementary travel lessons are
+// "T1"–"T6", so they never collide with the teacher's future lesson numbers.
+export function lessonLabel(lessonId: string): string {
+  return /^\d/.test(lessonId) ? `L${lessonId}` : lessonId;
+}
+
+// Numeric lessons first in order, then the travel lessons in order.
+export function compareLessonIds(a: string, b: string): number {
+  const isTravel = (id: string) => (/^\d/.test(id) ? 0 : 1);
+  return isTravel(a) - isTravel(b) || parseInt(a.replace(/\D/g, ''), 10) - parseInt(b.replace(/\D/g, ''), 10);
+}
+
 export function useVocabulary(selectedLessons: Record<string, boolean>) {
   return useMemo(() => {
     return DICTIONARY.filter(v => selectedLessons[v.lesson_id]);

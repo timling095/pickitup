@@ -49,6 +49,17 @@ Tap **View Terms** to browse every term in your current lesson selection as a se
 
 Lessons 1–18 are included, all from the same teacher's vocabulary lists.
 
+Six travel lessons (404 terms, none repeated from Lessons 1–18) come after them, with extra words for Osaka, Kyoto and Kobe:
+
+- **T1** Airport, customs and money
+- **T2** Trains, buses and taxis
+- **T3** Hotel and ryokan
+- **T4** Restaurants and food
+- **T5** Shopping and convenience stores
+- **T6** Sightseeing, directions and trouble
+
+These were written for this app rather than taken from the teacher's lists. Where a pitch accent couldn't be confirmed in a dictionary, the app shows "Pitch Accent N/A".
+
 ## Apple Pencil: known issue
 
 If your palm touches the screen just before the Pencil and the stroke starts very lightly, Safari can throw that stroke away. iPadOS rejects the palm and drops the Pencil along with it, so the app never sees it. This is a Safari limitation, and other web drawing apps such as Excalidraw do the same. Starting strokes with firmer contact, or touching the Pencil down before resting your hand, avoids it.

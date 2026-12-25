@@ -1,6 +1,6 @@
 import { useState, useMemo, type ReactNode } from 'react';
 import { Trash2, BookOpen, Search, Settings as SettingsIcon } from 'lucide-react';
-import { DICTIONARY, useVocabulary, applyVerbForm, filterByWordType, WORD_TYPE_LABELS } from './dictionary';
+import { DICTIONARY, useVocabulary, applyVerbForm, filterByWordType, WORD_TYPE_LABELS, lessonLabel, compareLessonIds } from './dictionary';
 import type { WordType } from './dictionary';
 import { DrillEngine, FlashcardEngine, isMastered } from './Drills';
 import type { FcRecord } from './Drills';
@@ -123,7 +123,7 @@ export default function App() {
   // Extract unique lesson IDs from DICTIONARY dynamically
   const lessons = useMemo(() => {
     const ids = Array.from(new Set(DICTIONARY.map(v => v.lesson_id)));
-    return ids.sort((a, b) => parseInt(a, 10) - parseInt(b, 10));
+    return ids.sort(compareLessonIds);
   }, []);
 
   // Filter vocabulary by selected lesson + word type using the query hook (shared across both modes)
@@ -263,7 +263,7 @@ export default function App() {
                 onClick={() => setSelectedLessons(prev => ({ ...prev, [lessonId]: !prev[lessonId] }))}
                 disabled={fcActive}
               >
-                L{lessonId}
+                {lessonLabel(lessonId)}
               </Chip>
             ))}
           </div>
