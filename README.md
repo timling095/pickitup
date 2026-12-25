@@ -49,7 +49,7 @@ Tap **View Terms** to browse every term in your current lesson selection as a se
 
 Lessons 1–18 are included, all from the same teacher's vocabulary lists.
 
-Six travel lessons (404 terms, none repeated from Lessons 1–18) come after them, with extra words for Osaka, Kyoto and Kobe:
+Six travel lessons (400 terms, none repeated from Lessons 1–18) come after them, with extra words for Osaka, Kyoto and Kobe:
 
 - **T1** Airport, customs and money
 - **T2** Trains, buses and taxis
@@ -57,6 +57,8 @@ Six travel lessons (404 terms, none repeated from Lessons 1–18) come after the
 - **T4** Restaurants and food
 - **T5** Shopping and convenience stores
 - **T6** Sightseeing, directions and trouble
+
+Each entry is the smallest unit worth knowing by itself (乗り遅れます, not 飛行機に乗り遅れる). Full phrases appear only when they're used whole in a specific situation.
 
 These were written for this app rather than taken from the teacher's lists. Where a pitch accent couldn't be confirmed in a dictionary, the app shows "Pitch Accent N/A".
 
