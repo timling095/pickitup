@@ -176,13 +176,13 @@ export function Settings({
   return (
     <>
       <div
-        className={`fixed inset-0 bg-slate-900/40 dark:bg-black/60 z-40 transition-opacity duration-200 ${
+        className={`fixed inset-x-0 top-0 bottom-(--app-bottom) bg-slate-900/40 dark:bg-black/60 z-40 transition-opacity duration-200 ${
           open ? 'opacity-100' : 'opacity-0 pointer-events-none'
         }`}
         onClick={onClose}
       />
       <div
-        className={`fixed inset-x-0 bottom-0 z-50 bg-white rounded-t-3xl shadow-2xl flex flex-col max-h-[calc(var(--app-height)-16px-env(safe-area-inset-top))] ${
+        className={`fixed inset-x-0 bottom-(--app-bottom) z-50 bg-white rounded-t-3xl shadow-2xl flex flex-col max-h-[calc(var(--app-height)-16px-env(safe-area-inset-top))] ${
           isDraggingSheet ? '' : 'transition-transform duration-250 ease-out'
         } ${open ? '' : 'translate-y-full'}`}
         style={{ transform: open && dragY > 0 ? `translateY(${dragY}px)` : undefined }}
