@@ -40,7 +40,7 @@ export function SearchSheet({
 
   useEffect(() => {
     if (!open) return;
-    const t = setTimeout(() => inputRef.current?.focus(), 50);
+    const t = setTimeout(() => inputRef.current?.focus({ preventScroll: true }), 50);
     return () => clearTimeout(t);
   }, [open]);
 
@@ -129,7 +129,7 @@ export function SearchSheet({
           isDraggingSheet ? '' : 'transition-transform duration-250 ease-out'
         } ${open ? '' : 'translate-y-full'}`}
         style={{
-          height: 'calc(100dvh - 16px - env(safe-area-inset-top))',
+          height: 'calc(var(--app-height) - 16px - env(safe-area-inset-top))',
           transform: open && dragY > 0 ? `translateY(${dragY}px)` : undefined
         }}
       >
@@ -157,7 +157,7 @@ export function SearchSheet({
             />
             {query && (
               <button
-                onClick={() => { setQuery(''); inputRef.current?.focus(); }}
+                onClick={() => { setQuery(''); inputRef.current?.focus({ preventScroll: true }); }}
                 className="flex-shrink-0 w-5 h-5 rounded-full bg-slate-300 text-white flex items-center justify-center cursor-pointer hover:bg-slate-400 transition-colors"
               >
                 <X size={12} strokeWidth={2.5} />

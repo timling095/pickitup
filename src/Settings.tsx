@@ -182,7 +182,7 @@ export function Settings({
         onClick={onClose}
       />
       <div
-        className={`fixed inset-x-0 bottom-0 z-50 bg-white rounded-t-3xl shadow-2xl flex flex-col max-h-[calc(100dvh-16px-env(safe-area-inset-top))] ${
+        className={`fixed inset-x-0 bottom-0 z-50 bg-white rounded-t-3xl shadow-2xl flex flex-col max-h-[calc(var(--app-height)-16px-env(safe-area-inset-top))] ${
           isDraggingSheet ? '' : 'transition-transform duration-250 ease-out'
         } ${open ? '' : 'translate-y-full'}`}
         style={{ transform: open && dragY > 0 ? `translateY(${dragY}px)` : undefined }}

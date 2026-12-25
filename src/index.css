@@ -72,6 +72,30 @@ body {
   height: 100%;
 }
 
+/* Home-screen app on iOS (class set in index.html): with a black-translucent status
+   bar, iOS draws the page from the very top of the display but reports a viewport
+   that is one status bar too short, so anything sized by 100% / 100dvh — or pinned
+   with `fixed bottom-0` — stops ~59px above the bottom edge and leaves a blank strip.
+   100vh is the full display there. The transform makes #root the containing block for
+   the fixed Search/Settings sheets and scrims, so they reach the real bottom too. */
+:root {
+  --app-height: 100dvh;
+}
+html.ios-standalone {
+  --app-height: 100vh;
+}
+html.ios-standalone,
+html.ios-standalone body,
+html.ios-standalone #root {
+  height: 100vh;
+}
+html.ios-standalone #root {
+  transform: translateZ(0);
+  /* Closed sheets park below #root's edge; clip (unlike hidden) can't be scrolled to
+     them, e.g. by focusing the search box while its sheet is still sliding in. */
+  overflow: clip;
+}
+
 /* Safe areas: the home-screen web app uses a `black-translucent` status bar with
    `viewport-fit=cover`, so the page runs under the status bar / Dynamic Island and
    the home indicator. Each screen still fills the whole display (so it scrolls
