@@ -72,48 +72,16 @@ body {
   height: 100%;
 }
 
-/* Home-screen app on iOS (class set in index.html): with a black-translucent status
-   bar, iOS draws the page from the very top of the display but reports a viewport
-   that is one status bar too short, so anything sized by 100% / 100dvh — or pinned
-   with `fixed bottom-0` — stops ~59px above the bottom edge and leaves a blank strip.
-   100vh is the full display there.
-   #root is `fixed` so its extra height doesn't count as document overflow: making
-   html/body 100vh instead gives the document a hidden 59px scroll of its own, which
-   steals swipes from the list and leaves its top pushed off-screen. The sheets and
-   scrims pin to --app-bottom, the (negative) offset down to the real bottom edge. */
-:root {
-  --app-height: 100dvh;
-  --app-bottom: 0px;
-}
-html.ios-standalone {
-  --app-height: 100vh;
-  --app-bottom: calc(100% - 100vh);
-}
-html.ios-standalone #root {
-  position: fixed;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 100vh;
-}
-
-/* Safe areas: the home-screen web app uses a `black-translucent` status bar with
-   `viewport-fit=cover`, so the page runs under the status bar / Dynamic Island and
-   the home indicator. Each screen still fills the whole display (so it scrolls
-   right to the edges and the footer sits at the real bottom) but pads its content
-   clear of those areas: its normal padding (--pad, set per screen and breakpoint),
-   or the inset plus a little air, whichever is larger. The top gets a full 1.5rem
-   below the status bar: iOS 26 blurs content just under it (its scroll-edge
-   effect), and with less clearance the title / Exit Drill sit inside that blur. Insets are 0 in a plain
-   Safari tab, and on iPad the normal padding already wins, so both look as before. */
-/* (--pad is only ever set by the screens' Tailwind classes — declaring a default
-   here would win over them, since unlayered CSS beats Tailwind's utility layer.) */
+/* Screen padding (--pad, set per screen and breakpoint by Tailwind classes; no default
+   declaration here, since unlayered CSS would beat them). Deliberately NO
+   `viewport-fit=cover` in index.html: without it iOS keeps the page clear of the status
+   bar and home indicator itself. Turning it on made the home-screen app's page one
+   status bar too short, which left a blank strip at the bottom and broke scrolling on
+   iPhone and iPad. The top inset is only a guard, and is 0 when iOS has already inset
+   the page. */
 .screen-pad {
-  padding:
-    max(var(--pad, 1.5rem), calc(env(safe-area-inset-top) + 1.5rem))
-    max(var(--pad, 1.5rem), env(safe-area-inset-right))
-    max(var(--pad, 1.5rem), calc(env(safe-area-inset-bottom) + 0.25rem))
-    max(var(--pad, 1.5rem), env(safe-area-inset-left));
+  padding: var(--pad, 1.5rem);
+  padding-top: max(var(--pad, 1.5rem), calc(env(safe-area-inset-top) + 1.5rem));
 }
 
 @font-face {

@@ -173,7 +173,7 @@ export default function App() {
   if (appState === 'drill') {
     if (activeMode === 'production') {
       return (
-        <main className="h-full overflow-hidden bg-slate-50 screen-pad [--pad:1rem] md:[--pad:2rem] font-sans text-slate-900 flex flex-col w-full max-w-full">
+        <main className="h-[100dvh] overflow-hidden bg-slate-50 screen-pad [--pad:1rem] md:[--pad:2rem] font-sans text-slate-900 flex flex-col w-full max-w-full">
           <FlashcardEngine
             vocabList={displayVocab}
             minWorking={fcMinWorking}
@@ -203,7 +203,7 @@ export default function App() {
     }
 
     return (
-      <main className="h-full overflow-hidden bg-slate-50 screen-pad [--pad:1rem] md:[--pad:2rem] font-sans text-slate-900 flex flex-col w-full max-w-full">
+      <main className="h-[100dvh] overflow-hidden bg-slate-50 screen-pad [--pad:1rem] md:[--pad:2rem] font-sans text-slate-900 flex flex-col w-full max-w-full">
         <DrillEngine
           vocabList={displayVocab}
           strictPitch={strictPitch}
@@ -227,7 +227,7 @@ export default function App() {
   }
 
   return (
-    <main className="h-full overflow-y-auto overscroll-y-contain bg-slate-50 screen-pad [--pad:1.5rem] md:[--pad:3rem] font-sans text-slate-900 flex justify-center items-start">
+    <main className="h-[100dvh] overflow-y-auto overscroll-y-contain bg-slate-50 screen-pad [--pad:1.5rem] md:[--pad:3rem] font-sans text-slate-900 flex justify-center items-start">
       <div className="w-full max-w-2xl flex flex-col min-h-full">
 
         <div className="mb-6 flex items-center justify-between gap-3">

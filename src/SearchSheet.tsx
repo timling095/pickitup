@@ -40,7 +40,7 @@ export function SearchSheet({
 
   useEffect(() => {
     if (!open) return;
-    const t = setTimeout(() => inputRef.current?.focus({ preventScroll: true }), 50);
+    const t = setTimeout(() => inputRef.current?.focus(), 50);
     return () => clearTimeout(t);
   }, [open]);
 
@@ -113,7 +113,7 @@ export function SearchSheet({
     <>
       {/* Scrim */}
       <div
-        className={`fixed inset-x-0 top-0 bottom-(--app-bottom) bg-slate-900/40 dark:bg-black/60 z-40 transition-opacity duration-200 ${
+        className={`fixed inset-0 bg-slate-900/40 dark:bg-black/60 z-40 transition-opacity duration-200 ${
           open ? 'opacity-100' : 'opacity-0 pointer-events-none'
         }`}
         onClick={onClose}
@@ -125,11 +125,11 @@ export function SearchSheet({
           piece (`flex-1 min-h-0`), filling whatever's left under the fixed handle/
           search/facet rows. */}
       <div
-        className={`fixed inset-x-0 bottom-(--app-bottom) z-50 bg-white rounded-t-3xl shadow-2xl flex flex-col ${
+        className={`fixed inset-x-0 bottom-0 z-50 bg-white rounded-t-3xl shadow-2xl flex flex-col ${
           isDraggingSheet ? '' : 'transition-transform duration-250 ease-out'
         } ${open ? '' : 'translate-y-full'}`}
         style={{
-          height: 'calc(var(--app-height) - 16px - env(safe-area-inset-top))',
+          height: 'calc(100dvh - 16px)',
           transform: open && dragY > 0 ? `translateY(${dragY}px)` : undefined
         }}
       >
@@ -157,7 +157,7 @@ export function SearchSheet({
             />
             {query && (
               <button
-                onClick={() => { setQuery(''); inputRef.current?.focus({ preventScroll: true }); }}
+                onClick={() => { setQuery(''); inputRef.current?.focus(); }}
                 className="flex-shrink-0 w-5 h-5 rounded-full bg-slate-300 text-white flex items-center justify-center cursor-pointer hover:bg-slate-400 transition-colors"
               >
                 <X size={12} strokeWidth={2.5} />
@@ -182,7 +182,7 @@ export function SearchSheet({
           ))}
         </div>
 
-        <div className="flex-1 min-h-0 overflow-y-auto overscroll-contain pt-4 pb-[calc(2rem+env(safe-area-inset-bottom))]">
+        <div className="flex-1 min-h-0 overflow-y-auto overscroll-contain pt-4 pb-8">
           <TermsTable
             vocab={results}
             showDicForm
