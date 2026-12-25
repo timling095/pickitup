@@ -45,6 +45,16 @@ While a Production session is in progress, this card is replaced by a **Session 
 
 Tap **View Terms** to browse every term in your current lesson selection as a searchable list (search matches term, reading, or meaning). Tap any row to mark it with a highlight — this is just a personal reminder and has no effect on drills. While a Production session is in progress, a **Practicing** tab also appears, filtering the list down to terms you haven't mastered yet.
 
+## Lessons
+
+Lessons 1–18 are included, all from the same teacher's vocabulary lists.
+
+## Apple Pencil: known issue
+
+If your palm touches the screen just before the Pencil and the stroke starts very lightly, Safari can throw that stroke away. iPadOS rejects the palm and drops the Pencil along with it, so the app never sees it. This is a Safari limitation, and other web drawing apps such as Excalidraw do the same. Starting strokes with firmer contact, or touching the Pencil down before resting your hand, avoids it.
+
+To see what the iPad is reporting, open the app with `?penlog` at the end of the address. A live event log then appears on the canvas.
+
 ## Managing your vocabulary list
 
 There's no in-app way to permanently hide or delete a term — if you want one gone for good, it needs to be removed from the underlying dataset directly.
